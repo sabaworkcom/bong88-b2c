@@ -1,0 +1,1915 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>202007_Marketing_report_-_Phase1</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="description" content="Redmine">
+  <meta name="keywords" content="issue,bug,tracker">
+  <meta name="csrf-param" content="authenticity_token">
+  <meta name="csrf-token"
+    content="6VGqJ1DwTdNlPFfWjbVHp3cM8z2L3QlWaqr+CAtMGHlPI9swJCBiWra6pk19aSlTqL+fGuMHLTiFFubgsCN0ZQ==">
+  <link rel="shortcut icon" href="https://nexdev.net/favicon.ico">
+  <link rel="stylesheet" media="all" href="../assets/jquery-ui-1.11.0.css">
+  <link rel="stylesheet" media="all" href="../assets/application.css">
+  <link rel="stylesheet" media="all" href="../assets/responsive.css">
+
+  <script src="../assets/jquery-1.11.1-ui-1.11.0-ujs-3.1.4.js"></script>
+  <script src="../assets/application.js"></script>
+  <script src="../assets/responsive.js"></script>
+  <script>
+    //<![CDATA[
+    $(window).load(function () { warnLeavingUnsaved('The current page contains unsaved text that will be lost if you leave this page.'); });
+    //]]>
+  </script>
+  <script src="../assets/theme.js"></script>
+
+  <link rel="stylesheet" media="screen" href="../assets/hint.css">
+  <link rel="stylesheet" media="screen" href="../assets/a_common_styles.css">
+  <link rel="stylesheet" media="screen" href="../assets/rmp_settings.css">
+  <script src="../assets/utils.js"></script>
+
+
+
+
+
+
+  <script src="../assets/select2.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/select2.css">
+  <script src="../assets/a_common_libs.js"></script>
+  <script src="../assets/select2_extentions.js"></script>
+
+
+
+
+
+
+  <script type="text/javascript">
+    RMPlus.Utils = (function (my) {
+      var my = my || {};
+
+      my.combobox_placeholder = 'Please, enter or select data';
+      my.combobox_404 = '404 error, URL not found';
+      my.combobox_error = 'Server error, please try again later';
+      my.relative_url_root = '';
+      my.redmine_version = '3.3.3.stable';
+      my.mobile = false
+
+      my.locale = {
+        clearButton: 'Clear',
+        closeButton: 'Close',
+        monthNames: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        quarterNames: ["I qr.", "II qr.", "III qr.", "IV qr."]
+      };
+
+      return my;
+    })(RMPlus.Utils || {});
+  </script>
+
+
+
+
+  <script src="../assets/layout_enhance.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/layout_enhance.css">
+  <link rel="stylesheet" media="screen" href="../assets/redmine_agile.css">
+  <link rel="stylesheet" media="screen" href="../assets/redmine_dmsf.css">
+  <link rel="stylesheet" media="screen" href="../assets/select2.min.css">
+  <script src="../assets/select2.min.js"></script>
+  <script src="../assets/redmine_dmsf.js"></script>
+  <script src="../assets/attachments_dmsf.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/vs.css">
+  <link rel="stylesheet" media="screen" href="../assets/fixes.css">
+  <script src="../assets/highlight.pack.min.js"></script>
+  <script src="../assets/loader.js"></script>
+  <script src="../assets/issue-history-tabs.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/issue_templates.css">
+  <link rel="stylesheet" media="screen" href="../assets/questions.css">
+  <link rel="stylesheet" media="screen" href="../assets/spent_time_query.css">
+  <script src="../assets/slides.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/style.css">
+  <link rel="stylesheet" media="all" href="../assets/sidebar_hide.css">
+  <script src="../assets/sidebar_hide.js"></script>
+  <link rel="stylesheet" media="all" href="../assets/jquery.Jcrop-0.9.12.min.css">
+  <link rel="stylesheet" media="all" href="../assets/clipboard_image_paste.css">
+  <script src="../assets/jcrop-0.9.12-p1.min.js"></script>
+  <script src="../assets/clipboard_image_paste.js"></script>
+  <script type="text/javascript">
+    var j$cbp = $;
+  </script>
+  <script src="../assets/checklists.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/checklists.css">
+  <link rel="stylesheet" media="screen" href="../assets/redmine_people.css">
+  <script src="../assets/people_select2.js"></script>
+  <!-- page specific tags -->
+  <script src="../assets/attachments.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/redmine_tags.css">
+  <script src="../assets/redmine_tags.js"></script>
+  <script src="../assets/select2(1).js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/select2(1).css">
+  <script src="../assets/select2_helpers.js"></script>
+</head>
+
+<body class="theme-A1 project-nap-accounting-report controller-wiki action-show">
+
+  <div id="wrapper">
+
+    <div class="flyout-menu js-flyout-menu">
+
+
+      <div class="flyout-menu__search">
+        <form action="https://nexdev.net/projects/nap-accounting-report/search" accept-charset="UTF-8" method="get">
+          <input name="utf8" type="hidden" value="✓">
+          <input type="hidden" name="wiki_pages" value="1">
+          <label class="search-magnifier search-magnifier--flyout" for="flyout-search">⚲</label>
+          <input type="text" name="q" id="flyout-search" class="small js-search-input" placeholder="Search">
+        </form>
+      </div>
+
+      <div class="flyout-menu__avatar ">
+        <a href="https://nexdev.net/users/17"><img default="default" rating="PG" alt="" title="" class="gravatar"
+            ssl="false" width="80" height="80" src="../assets/ronny.nguyen.jpg"></a>
+        <a href="https://nexdev.net/people/17">ronny.nguyen</a>
+      </div>
+
+      <h3>Project</h3>
+      <span class="js-project-menu"></span>
+
+      <h3>General</h3>
+      <span class="js-general-menu"></span>
+
+      <span class="js-sidebar flyout-menu__sidebar"></span>
+
+      <h3>Profile</h3>
+      <span class="js-profile-menu"></span>
+
+    </div>
+
+    <div id="wrapper2">
+      <div id="wrapper3">
+        <div id="top-menu" style="visibility: visible;">
+          <div id="account">
+            <ul class="dropit">
+              <li><a class="my-account" href="https://nexdev.net/my/account">My account</a></li>
+              <li><a class="logout" rel="nofollow" data-method="post" href="https://nexdev.net/logout">Sign out</a></li>
+            </ul>
+          </div>
+          <div id="loggedas"><img id="toggle_img" src="../assets/navigation-up.png"
+              style="     position: absolute;     z-index: 99999;     right: 310px;     top: -3px;     width: 30px;     cursor: pointer 	">Logged
+            in as <a href="https://nexdev.net/people/17">ronny.nguyen</a></div>
+          <ul class="dropit">
+            <li><a class="home" href="https://nexdev.net/welcome">Home</a></li>
+            <li><a class="my-page" href="https://nexdev.net/my/page">My page</a></li>
+            <li><a class="projects" href="https://nexdev.net/projects">Projects</a></li>
+            <li class="dropit-trigger"><a class="custom-queries-menu"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products#">Custom queries
+                ▽</a>
+              <ul class="queries dropit-submenu dropit" style="display: none;">
+                <li><a class="query" href="https://nexdev.net/issues?query_id=742">All hotfixes_LastMonth</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=138">All Projects - Deployment Tickets</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=777">Alpha, NAP, ExtNAP: Closed Features
+                    &amp; Hotfixes last week</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=774">Alpha, NAP, ExtNAP: Open Features
+                    &amp; Hotfix - Other PMs</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1501">Alpha, NAP, ExtNAP: Release in the
+                    next 30 days</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=776">Alpha, NAP, ExtNAP: Release Plan in a
+                    month</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1833">Audit: Orphaned Trackers</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1613">Ben Deploying Schedule</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1854">BU Assignment</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=809">Bug, Hotfix are Wont Fix or Fixed
+                    Later</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=822">Business Request - Last 30 Days</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=824">Business Request: Open Features</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1614">Candy - Deploying Schedule</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1498">Candy's Reports</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=817">CSD Request - Last 30 days Report</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=803">CSD Request - Open Issues</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=858">Design Team - Open Tasks</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=44">Group By Projects</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=631">Hotfix - Updated Last Week</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=812">Hotfix for Alpha, NAP, ExtNAP</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=732">Incidents_LastMonth</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=863">Iris Team - Open Tasks</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1679">Julien - Upcoming Release</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1391">Monthly - Feature/Hotfix/Support -
+                    Data Epic</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=902">NSD - Open Features</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=859">Olympus Team - Open Tasks</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=804">OPS Request - Open Issues</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1853">Orphaned Trackers</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1738">Pioneers - Task Management by
+                    Assignee</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1739">Pioneers Task Management by
+                    Project</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1845">Pioneers – BU Assignment Review</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1021">PMO - Open Features without Release
+                    Date</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=802">Request list - Group by Department
+                    (CSD, OPS, Finance, etc.)</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1865">Sprint Meeting</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1360">Task Management</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1798">Weekly Report</a></li>
+              </ul>
+            </li>
+            <li class="dropit-trigger"><a class="my-queries-menu"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products#">My queries
+                ▽</a>
+              <ul class="queries dropit-submenu dropit" style="display: none;">
+                <li><a class="query" href="https://nexdev.net/issues?query_id=193">My Features</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1364">Wabi Sabi Query</a></li>
+              </ul>
+            </li>
+            <li><a class="people" href="https://nexdev.net/people">People</a></li>
+            <li class="dropit-trigger"><a class="spent-time-query"
+                href="https://nexdev.net/projects/House_Win_Loss_by_Products/spent_time_query">Spent time queries ▽</a>
+              <ul class="dropit-submenu dropit" style="display: none;">
+                <li><a
+                    href="https://nexdev.net/time_entries?utf8=%E2%9C%93&amp;f[]=spent_on&amp;op[spent_on]=%3Et-&amp;v[spent_on][]=14&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=project&amp;v[query]=last%202%20weeks%20spent%20time%20group%20by%20project">
+                    Last 2 weeks spent time group by project
+                  </a></li>
+                <li><a
+                    href="https://nexdev.net/time_entries?utf8=%E2%9C%93&amp;f[]=spent_on&amp;op[spent_on]=w&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=user&amp;v[query]=Candy%20Spenttime">
+                    Your spent time this week
+                  </a></li>
+                <li><a
+                    href="https://nexdev.net/time_entries?f[]=spent_on&amp;op[spent_on]=m&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=spent_on&amp;v[query]=Your%20spent%20time%20this%20month">
+                    Your spent time this month
+                  </a></li>
+                <li><a
+                    href="https://nexdev.net/time_entries?f[]=spent_on&amp;op[spent_on]=lm&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=spent_on&amp;v[query]=Your%20spent%20time%20last%20month">
+                    Your spent time last month
+                  </a></li>
+                <li><a
+                    href="https://nexdev.net/time_entries/report?criteria[]=user&amp;f[]=spent_on&amp;op[spent_on]=lm&amp;f[]=user_id&amp;op[user_id]=*&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=&amp;columns=day&amp;criteria[]=&amp;v[query]=Spent%20Time%20of%20All">
+                    Spent Time of All
+                  </a></li>
+              </ul>
+            </li>
+            <li><a class="WorkLoad" href="https://nexdev.net/work_load/show">Workload</a></li>
+            <li><a class="questions" href="https://nexdev.net/questions">Help &amp; Support</a></li>
+          </ul>
+        </div>
+
+        <div id="header">
+
+          <a href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products#"
+            class="mobile-toggle-button js-flyout-menu-toggle-button"></a>
+
+          <div id="main-menu" class="tabs">
+            <ul>
+              <li><a class="overview" href="https://nexdev.net/projects/nap-accounting-report">Overview</a></li>
+              <li><a class="activity" href="https://nexdev.net/projects/nap-accounting-report/activity">Activity</a>
+              </li>
+              <li><a class="s2b-lists"
+                  href="https://nexdev.net/lists/index?project_id=nap-accounting-report">Taskboard</a></li>
+              <li><a class="roadmap" href="https://nexdev.net/projects/nap-accounting-report/roadmap">Roadmap</a></li>
+              <li><a class="issues" href="https://nexdev.net/projects/nap-accounting-report/issues">Issues</a></li>
+              <li><a accesskey="7" class="new-issue"
+                  href="https://nexdev.net/projects/nap-accounting-report/issues/new">New issue</a></li>
+              <li><a class="gantt" href="https://nexdev.net/projects/nap-accounting-report/issues/gantt">Gantt</a></li>
+              <li><a class="agile" href="https://nexdev.net/projects/nap-accounting-report/agile/board">Agile</a></li>
+              <li><a class="agile-backlog"
+                  href="https://nexdev.net/projects/nap-accounting-report/agile_versions">Backlog</a></li>
+              <li><a class="calendar"
+                  href="https://nexdev.net/projects/nap-accounting-report/issues/calendar">Calendar</a></li>
+              <li><a class="news" href="https://nexdev.net/projects/nap-accounting-report/news">News</a></li>
+              <li><a class="dmsf" href="https://nexdev.net/projects/nap-accounting-report/dmsf">DMSF</a></li>
+              <li><a class="documents" href="https://nexdev.net/projects/nap-accounting-report/documents">Documents</a>
+              </li>
+              <li><a class="wiki selected" href="https://nexdev.net/projects/nap-accounting-report/wiki">Wiki</a></li>
+              <li><a class="settings" href="https://nexdev.net/projects/nap-accounting-report/settings">Settings</a>
+              </li>
+            </ul>
+            <div class="tabs-buttons" style="display:none;">
+              <button class="tab-left" onclick="moveTabLeft(this); return false;"></button>
+              <button class="tab-right" onclick="moveTabRight(this); return false;"></button>
+            </div>
+          </div>
+        </div>
+
+        <div id="main" class="" style="visibility: visible;">
+          <div id="sidebar">
+
+            <h3>Wiki</h3>
+            <ul>
+              <li><a href="https://nexdev.net/projects/nap-accounting-report/wiki">Start page</a></li>
+              <li><a href="https://nexdev.net/projects/nap-accounting-report/wiki/index">Index by title</a></li>
+              <li><a href="https://nexdev.net/projects/nap-accounting-report/wiki/date_index">Index by date</a></li>
+            </ul>
+
+
+
+          </div>
+
+          <div id="content">
+
+            <div class="contextual">
+              <a class="icon icon-add" data-remote="true"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/new">New wiki page</a>
+              <a class="icon icon-edit" accesskey="e"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products/edit">Edit</a>
+              <a class="wiki_page-1840-watcher icon icon-fav-off" data-remote="true" rel="nofollow" data-method="post"
+                href="https://nexdev.net/watchers/watch?object_id=1840&amp;object_type=wiki_page">Watch</a>
+              <a class="icon icon-lock" rel="nofollow" data-method="post"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products/protect?protected=1">Lock</a>
+
+              <a class="icon icon-move"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products/rename">Rename</a>
+
+              <a class="icon icon-history"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products/history">History</a>
+            </div>
+
+
+
+            <div class="wiki wiki-page"><p style="border-bottom: 0px; padding: 2px 10px 1px 0px; margin: 0px 0px 10px; -webkit-text-stroke-width: 0px; text-align: center;"><span style="font-size:36px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><strong><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Marketing Report</span></span></span></span></span></span></span></span></span></span></span></span>&nbsp;-&nbsp;</strong></span><span style="color:#000000;"><strong>Phase 1</strong></span></span></span></p>
+
+<hr>
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><strong>Revision History</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<table style="border-collapse:collapse; margin-bottom:1em; border:1px solid #bbbbbb; padding:4px; color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial">
+	<tbody>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:90px">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">Date</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:90px">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">Version</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:350px">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">Description</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:90px">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">Feature #</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:120px">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">BA</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:120px">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">PM</span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">02 Jul , 2020</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">
+			<p style="margin:0px">&nbsp;</p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Create the specification</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">#137395</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Jodie Bui</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Ben Nguyễn</span></span></td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">20 Jul, 2020</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">Update info after KO, add Report Permission section</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Jodie Bui</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Ben Nguyễn</span></span></td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">22 Jul, 2020</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p>Change Today mode to Yesterday mode</p>
+
+			<p>&nbsp;</p>
+
+			<p><strong>The report only support data to Yesterday only, no support Today&#39;s data</strong></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Jodie Bui</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Ben Nguyễn</span></span></td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">27 Aug, 2020</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">Update CR and RR after the changes on phase2</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Jodie Bui</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">30 Sep, 2020</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">The report can support Today data, so we need to change Yesterday to Today</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Jodie Bui</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyễn</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">10 Mar, 2021</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">Add Currency filter and change Datepiker control on filter section</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Jodie Bui</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">16 Jun, 2021</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">Remove logic to hide RR and CR on Business Performance Highlights</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><a class="issue tracker-6 status-5 priority-2 priority-default closed parent" href="https://nexdev.net/issues/161048" style="color: rgb(153, 153, 153); text-decoration: line-through; overflow-wrap: break-word; font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px;" title="Feature: MPA - Add new Currency filter and Bonus Type to Bonus Info (Closed)">#161048</a></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Jodie Bui</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">19 Oct, 2021</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p>Hide RR and CR if user is limited Last x Days permission</p>
+
+			<p><span style="color: rgb(51, 51, 51); font-family: Tahoma, Geneva, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">Code change to get FTD members in DepositInfo table</span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">#159910</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Jodie Bui</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><span style="color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">16 Nov, 2021</span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">Changes on AU, AU NRU term to get list of members having bet tickets</span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">#161048</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Jodie Bui</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">&nbsp;</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><strong>Contents</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><a href="https://nexdev.net/projects/p100043/wiki/NovaCash_Marketing_Report#1I" style="color:#005782; text-decoration:none; overflow-wrap:break-word">I. Introduction</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></strong></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><a href="https://nexdev.net/projects/p100043/wiki/NovaCash_Marketing_Report#2I" style="color:#005782; text-decoration:none; overflow-wrap:break-word">II. Specific Requirements</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<hr>
+<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp;<span style="color:#b22222"><strong>I. Introduction</strong></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">This document provide more information for the filter section of marketing report.</span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">For overview of the report, please refer <a href="https://nexdev.net/projects/p100043/wiki/NovaCash_Marketing_Report">this spec</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Report Time Zone: <strong>GMT + 8</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><u><strong>Note</strong></u>: The report only support data to Yesterday, no support today&#39;s data</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#b22222"><strong>II. Specifiec Requirements&nbsp;</strong></span></span></span></p>
+
+<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#0000cd;"><strong>1. Report filter</strong></span></span></span></p>
+
+<ul>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Mockup:</span></span></span></span></span></span></span></span></span></span></span></span></span></span>&nbsp;<span style="color:#000000">please refer <a href="#3. Mockup">here</a></span></span></span></li>
+	<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Description&nbsp;</span></span>
+	<table style="background-color:#ffffff;border-collapse:collapse;border:1px solid #bbbbbb;font-family:tahoma;margin-bottom:1em;margin-left:0px;padding:4px;width:1200px;">
+		<tbody>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:20px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;#</span></span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:180px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Label</span></span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:130px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Control | Format</span></span></span></td>
+				<td style="border: 1px solid rgb(187, 187, 187); padding: 4px; background-color: rgb(0, 149, 204); width: 150px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Value | Default&nbsp;</span></span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:250px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Constraint | Behaviour</span></span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:250px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Description | Remark</span></span></span></td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp;</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">Brand</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Dropdown list</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Single selection</span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Value</strong>:</span></span></p>
+
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="font-family: Arial, Helvetica, sans-serif;">&nbsp;&nbsp; &raquo; N88</span></p>
+
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="font-family: Arial, Helvetica, sans-serif;">&nbsp; &nbsp;&raquo; N8B</span></p>
+
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><span style="font-family: Arial, Helvetica, sans-serif;">&nbsp;&nbsp; &raquo; N8G</span></p>
+				</td>
+				<td style="border: 1px solid rgb(187, 187, 187); padding: 4px; background-color: rgb(255, 255, 255); width: 200px;">&nbsp;</td>
+				<td style="border: 1px solid rgb(187, 187, 187); padding: 4px; background-color: rgb(255, 255, 255); width: 300px;">&nbsp;</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center">1</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Report Date</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border: 1px solid rgb(187, 187, 187); padding: 4px; background-color: rgb(255, 255, 255); width: 200px;">&nbsp;</td>
+				<td style="border: 1px solid rgb(187, 187, 187); padding: 4px; background-color: rgb(255, 255, 255); width: 300px;">&nbsp;</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">1.1</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Report Date dropdown</span></span></td>
+				<td style="border: 1px solid rgb(187, 187, 187); padding: 4px; background-color: rgb(255, 255, 255); width: 80px;">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Dropdown list</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Single selection</span></span></p>
+
+				<p>&nbsp;</p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Value</strong>:<br>
+				&nbsp; &nbsp;&raquo; Yesterday<br>
+				&nbsp; &nbsp;&raquo; Last 7 days</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; Last 30 days</span></span></p>
+
+				<p><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; This Week<br>
+				&nbsp; &nbsp;&raquo; This Month<br>
+				&nbsp; &nbsp;&raquo; Last Week</span></span></s></p>
+
+				<p><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; Last Month</span></span></s></p>
+
+				<p>&nbsp;</p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Default</strong>: Yesterday</span></span></p>
+				</td>
+				<td style="border: 1px solid rgb(187, 187, 187); padding: 4px; background-color: rgb(255, 255, 255); width: 300px;">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">1.2</span></span></td>
+				<td style="border: 1px solid rgb(187, 187, 187); padding: 4px; background-color: rgb(255, 255, 255); width: 100px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Report Date textbox</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Textbox</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Readonly</span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Load the report date range based on the selected item on the Report Date dropdown:</span></span></p>
+
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If Yesterday&nbsp;is selected: show&nbsp; Yesterday&#39;s date (MM/DD/YYYY)</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If Last 7 days is selected: show date range: [yesterday&#39;s date] - [yesterday&#39;s date - 6]</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If Last 30 days is selected, show date range:&nbsp;[yesterday&#39;s date] - [yesterday&#39;s date - 29]</span></span></li>
+					<li><s><font face="Arial, Helvetica, sans-serif">If This Week/This Month/Last Week/Last Month is selected, show begin date and end date of related week/month.</font></s></li>
+				</ul>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p>&nbsp;</p>
+				</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">2</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">2.1</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date checkbox</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Checkbox</span></span></p>
+
+				<p>&nbsp;</p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Value</strong>:<br>
+				&nbsp; &nbsp;&raquo; checked<br>
+				&nbsp; &nbsp;&raquo; un-checked</span></span></p>
+
+				<p>&nbsp;</p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Default: </strong>checked</span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">2.2</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date dropdown</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Dropdown</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Value</strong>:<br>
+				&nbsp; &nbsp;&raquo;&nbsp;Previous Period&nbsp;</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo;&nbsp;Same period last year</span></span></p>
+
+				<p>&nbsp;</p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Default: </strong>Previous Period&nbsp;</span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If&nbsp;Compare Date checkbox is checked, active/enable</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If&nbsp;Compare Date checkbox is un-checked, inactive/readonly</span></span></li>
+				</ul>
+
+				<p>&nbsp;</p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">2.3</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date textbox</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Textbox</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Readonly</span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Load the comparation date based on the selected item</span></span></p>
+
+				<p>&nbsp;</p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If Last x days is selected in Report Date dropdown:</span></span></p>
+
+				<ul>
+					<li>If&nbsp;<span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Previous Period is selected:</span></span>
+
+					<ul>
+						<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">CD To Date = RD From&nbsp;Date&nbsp;- (Length RD + 1)</span></span></li>
+						<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">CD From Date =&nbsp;&nbsp;CD To Date&nbsp;-&nbsp;Length RD</span></span></li>
+						<li><font face="Arial, Helvetica, sans-serif">ex: </font>
+						<ul>
+							<li><font face="Arial, Helvetica, sans-serif">RD From Date = 07/11/2020</font></li>
+							<li><font face="Arial, Helvetica, sans-serif">RD To Date = 07/17/2020</font></li>
+							<li>=&gt; CD To Date = 07/10/2020</li>
+							<li>=&gt; CD From Date = 07/04/2020</li>
+						</ul>
+						</li>
+					</ul>
+					</li>
+				</ul>
+
+				<p>&nbsp;</p>
+
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If SPLY is selected, show the same date range with the&nbsp;Report Date textbox in previous year</span></span></li>
+				</ul>
+
+				<p>&nbsp;</p>
+
+				<ul>
+					<li><font face="Arial, Helvetica, sans-serif"><u><strong>Note</strong></u>: For Last x days , if Report Date includes any special Date (29 Feb), CD From Date shall be auto extended 1 day to equal length of x days as Report Date</font></li>
+				</ul>
+
+				<p>&nbsp;</p>
+
+				<p><font face="Arial, Helvetica, sans-serif">If This Week/This Month/Last Week/Last Month is selected, just display full related week/month.</font></p>
+
+				<p>&nbsp;</p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">3</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">View by</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Radiobutton</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Value</strong>:<br>
+				&nbsp; &nbsp;&raquo; Daily<br>
+				&nbsp; &nbsp;&raquo; Weekly</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; Monthly</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Default: </strong>all options are readonly</span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If&nbsp;Yesterday&nbsp;is selected, Daily is enable and selected by default</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If Last 7 days is selected,&nbsp;Daily is enable and selected by default</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If Last 30 days is selected, Daily and Weekly are enable, Weekly is selected by default</span></span></li>
+				</ul>
+
+				<p>&nbsp;</p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><u>Note</u>: Starting date of week shall begin from <u><strong>Monday</strong></u>.</span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">Currency</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Dropdown</span></span></p>
+
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Multiple selection</span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Value:</strong></span></span></p>
+
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; All</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; EUR</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; CNY</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; USD</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; GBP</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; MYR</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Default: All</strong></span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">4</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Base Currency</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Dropdown</span></span></p>
+
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Single selection</span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Value:</strong></span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; EUR</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; CNY</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; USD</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; GBP</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &nbsp;&raquo; MYR</span></span></p>
+
+				<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Default:</strong>&nbsp;EUR</span></span></p>
+
+				<p style="margin: 0px; color: rgb(51, 51, 51); font-family: tahoma; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-style: initial; text-decoration-color: initial;">&nbsp;</p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">5</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Submit</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Button</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			</tr>
+		</tbody>
+	</table>
+	</li>
+</ul>
+
+<p>&nbsp;</p>
+
+<p style="margin-left: 40px;">&nbsp;</p>
+
+<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#0000cd;"><strong>2. Report Data</strong></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><strong>2.1. Business Performance Hightlights</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<ul>
+	<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000">Mockup: please refer <a href="#3. Mockup">here</a></span></span></span></li>
+	<li style="font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><font color="#000000">Description:</font></span></span>
+	<ul>
+		<li style="font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><font color="#000000">The area is expanded by default</font></span></span></li>
+		<li style="font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User can click on the icon to collapse or expand the area&nbsp;</span></span></li>
+		<li style="font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">It is includes the following section:</span></span>
+		<ul>
+			<li style="font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Total section</span></span></li>
+			<li style="font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Users&#39;s activities section</span></span></li>
+			<li style="font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Concurrent users section</span></span></li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+</ul>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px">&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><a id="2.1.1 Total section" name="2.1.1 Total section"><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><strong>2.1.1&nbsp;Total section</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></a></span></span></p>
+
+<table style="background-color:#ffffff;border-collapse:collapse;border:1px solid #bbbbbb;font-family:tahoma;margin-bottom:1em;margin-left:0px;padding:4px;width:80%;">
+	<tbody>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:30px">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff"><strong>&nbsp;&nbsp;</strong>#&nbsp; &nbsp;</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:250px">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Field | Header</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:230px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">Control | Format</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:230px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Data sample</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:300px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">Formula&nbsp;| Data Source</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:500px">
+			<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Description | Remark</span></span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">1</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Total Users</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p>&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">1.1</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Total Users - Number</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Format</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo; Number</span></span></p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count(UserId)</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count all users currently in the system</span></span></li>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Report Date range and customer status dont affect to the statistics</span></span></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">1.2</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date - number</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count(UserId)</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count all users in the system who created within the Compare Date range (User Created Date &lt;= Compare Date Todate)</span></span></p>
+
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">From Date: the beginning date</span></span></li>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Todate: Compare Date Todate</span></span></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">1.3</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date - Percentage&nbsp;</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Format</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo; Percentage&nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Positive value: <span style="color:#008000">green</span> &nbsp; &nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Negative value: <span style="color:#ff0000">red</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Positive value: <font color="#008000">+2%</font>&nbsp; &nbsp;&nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Negative value: <font color="#ff0000">-2%</font></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">([1.1] - [1.2]) / [1.2]</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">2</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">PU (APA)</span></span></s></p>
+
+			<p><span style="color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">Total Deposit Users</span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">2.1</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">Total Deposit Users</span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text (hint text)</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">2.2</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">Total Deposit Users</span> <span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"> - number</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Format</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo; Number</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count(UserId)</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count all users currently in the system who have First Deposit action (Count in DepositInfo table, all members who have FirstDeposit = 1 and Status = 3)</span></span></li>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Report Date range and customer status dont affect to the statistics</span></span></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">2.3</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date - number</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count(UserId)</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count all users currently in the system who have First Deposit action within the date range (First Deposit Date &lt;=&nbsp;Compare Date Todate):</span></span></p>
+
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">From Date: the beginning date</span></span></li>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Todate: Compare Date Todate</span></span></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">2.4</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date - Percentage</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Format</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo; Percentage&nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Positive value: <span style="color:#008000">green</span> &nbsp; &nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Negative value: <span style="color:#ff0000">red</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Positive value: <font color="#008000">+2%</font>&nbsp; &nbsp;&nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Negative value: <font color="#ff0000">-2%</font></span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">([2.2] - [2.3]) / [2.3]</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">3</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">AU</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">3.1</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">Active Users</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><span style="background-color:#ffff00;">Control</span></strong><span style="background-color:#ffff00;">:</span></span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">&nbsp; &raquo;&nbsp;Text (hint text)</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">3.2</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">Active Users - number</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><span style="background-color:#ffff00;">Control</span></strong><span style="background-color:#ffff00;">:</span></span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">&nbsp; &raquo;&nbsp;Text</span></span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><span style="background-color:#ffff00;">Format</span></strong><span style="background-color:#ffff00;">:</span></span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">&nbsp; &raquo; Number</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">Count distinct..</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">Count distinct users who have bet tickets&nbsp;created within the report date range.&nbsp;</span></span></span></li>
+				<li><span style="color: rgb(0, 0, 0); font-family: Calibri, sans-serif; font-size: 14.6667px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: nowrap; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span style="background-color:#ffff00;">Bet ticket: include&nbsp;normal ticket, free spin, free bet, jackpot..., not include transfer/&nbsp;deposit/withdraw</span></span></li>
+				<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">The tickets might be bet tickets or transfer tickets ( with seperate product)</span></span></span></s></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">3.3</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">Compare Date - number</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><span style="background-color:#ffff00;">Control</span></strong><span style="background-color:#ffff00;">:</span></span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">&nbsp; &raquo;&nbsp;Text</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">Count distinct users who have bet tickets created within the Compare Date&nbsp;range</span></span></span></li>
+				<li><span style="color: rgb(0, 0, 0); font-family: Calibri, sans-serif; font-size: 14.6667px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: nowrap; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span style="background-color:#ffff00;">Bet ticket: include&nbsp;normal ticket, free spin, free bet, jackpot..., not include transfer/&nbsp;deposit/withdraw</span></span></li>
+				<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">The tickets might be bet tickets or transfer tickets ( with seperate product)</span></span></span></s></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">3.4</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">Compare Date - Percentage</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><span style="background-color:#ffff00;">Control</span></strong><span style="background-color:#ffff00;">:</span></span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">&nbsp; &raquo;&nbsp;Text</span></span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong><span style="background-color:#ffff00;">Format</span></strong><span style="background-color:#ffff00;">:</span></span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">&nbsp; &raquo; Percentage&nbsp;</span></span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">&nbsp; &raquo;&nbsp;Positive value: </span><span style="color:#008000"><span style="background-color:#ffff00;">green</span></span><span style="background-color:#ffff00;"> &nbsp; &nbsp;</span></span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">&nbsp; &raquo;&nbsp;Negative value: </span><span style="color:#ff0000"><span style="background-color:#ffff00;">red</span></span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">Positive value: </span><font color="#008000"><span style="background-color:#ffff00;">+2%</span></font><span style="background-color:#ffff00;">&nbsp; &nbsp;&nbsp;</span></span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">Negative value: </span><font color="#ff0000"><span style="background-color:#ffff00;">-2%</span></font></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="background-color:#ffff00;">([3.2] - [3.3]) / [3.3]</span></span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p>&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">4</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">NRU</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">4.1</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Newly Registered Users&nbsp;</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text (hint text)</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">4.2</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Newly Registered Users - number</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Format</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo; Number</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count(UserId)</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count all users who registered within the report date range.&nbsp;</span></span></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">4.3</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date - number</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count(UserId)</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Count all users who registered within the Compare Date range.&nbsp;</span></span></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">4.4</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date - Percentage</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Format</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo; Percentage&nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Positive value: <span style="color:#008000">green</span> &nbsp; &nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Negative value: <span style="color:#ff0000">red</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">([4.2] - [4.3]) / [4.3]</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><font face="Arial, Helvetica, sans-serif">5</font></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">CR</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li>Hide CR if user is limited Last x Days permission</li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">5.1</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Churn Rate</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text (hint text)</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">5.2</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Churn Rate - Percentage</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Format</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo; Percentage</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having no ticket within&nbsp;date range] / [Total Users based on Report Date Todate]</span></span></p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having no ticket within&nbsp;Report Date range]: Count all users who have</span></span>
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User Created Date &lt;= Report Date Todate and</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">At least 1 bet tickets or ticket transfer whose created Date &lt;=&nbsp;Report Date Todate and</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Have <strong><u>no</u> </strong>bet ticket&nbsp;or transfer ticket&nbsp;created within Report Date range</span></span></li>
+				</ul>
+				</li>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total User]: total all users who created &lt;= Report Date Todate</span></span></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">5.3</span></span></s></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date - number</span></span></s></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></s></p>
+
+			<p><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></s></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having no ticket within&nbsp;Compare Date range] / [Total Users based on Compare Date Todate]</span></span></s></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having no ticket within&nbsp;Compare Date range]: Count all users who have</span></span></s>
+				<ul>
+					<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User Created Date &lt;= Compare Date Todate and</span></span></s></li>
+					<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">At least 1 bet tickets or ticket transfer whose created Date &lt;=&nbsp;Compare Date Todate and</span></span></s></li>
+					<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Have <strong><u>no</u> </strong>bet ticket&nbsp;or transfer ticket&nbsp;created within Compare Date range</span></span></s></li>
+				</ul>
+				</li>
+				<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total User]: total all users who created &lt;= Compare Date Todate</span></span></s></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">5.4</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date - Percentage</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Format</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo; Percentage&nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Positive value: <span style="color:#008000">green</span> &nbsp; &nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Negative value: <span style="color:#ff0000">red</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">([Total users having no ticket within Report date range] -&nbsp;[Total users having no ticket within&nbsp;<strong>Compare Date range</strong>]) /&nbsp;[Total Users based on Report Date Todate]</span></span></p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having no ticket within&nbsp;Report Date range]: Count all users who have</span></span>
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User Created Date &lt;= Report Date Todate and</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">At least 1 bet tickets or ticket transfer whose created Date &lt;=&nbsp;Report Date Todate and</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Have <strong><u>no</u> </strong>bet ticket&nbsp;or transfer ticket&nbsp;created within Report Date range</span></span></li>
+				</ul>
+				</li>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having no ticket within&nbsp;Compare Date range]: Count all users who have</span></span>
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User Created Date &lt;= Compare Date Todate and</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">At least 1 bet tickets or ticket transfer whose created Date &lt;=&nbsp;Compare Date Todate and</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Have <strong><u>no</u> </strong>bet ticket&nbsp;or transfer ticket&nbsp;created within Compare Date range</span></span></li>
+				</ul>
+				</li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><font face="Arial, Helvetica, sans-serif">6</font></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">RR</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li>Hide RR&nbsp;if user is limited Last x Days permission</li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">6.1</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Retention Rate</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text (hint text)</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">6.2</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Retention Rate - Percentage</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Format</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo; Percentage</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having tickets within&nbsp;date range] / [Total Users based on Report Date Todate]</span></span></p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having tickets within&nbsp;Report Date range]: Count all users who have</span></span>
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User Created Date &lt;= Report Date Todate and</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Have bet tickets or transfer tickets created within Report Date range</span></span></li>
+				</ul>
+				</li>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total User]: total all users who created &lt;= Report Date Todate</span></span></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">6.3</span></span></s></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date - number</span></span></s></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></s></p>
+
+			<p><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></s></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having tickets within&nbsp;Compare Date range] / [Total Users based on Compare Date Todate]</span></span></s></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having tickets within&nbsp;Compare Date range]: Count all users who have</span></span></s>
+				<ul>
+					<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User Created Date &lt;= Compare Date Todate and</span></span></s></li>
+					<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Have bet tickets or transfer tickets created within Compare Date range</span></span></s></li>
+				</ul>
+				</li>
+				<li><s><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total User]: total all users who created &lt;= Compare Date Todate</span></span></s></li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">6.4</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Compare Date - Percentage</span></span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Control</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Text</span></span></p>
+
+			<p>&nbsp;</p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><strong>Format</strong>:</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo; Percentage&nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Positive value: <span style="color:#008000">green</span> &nbsp; &nbsp;</span></span></p>
+
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">&nbsp; &raquo;&nbsp;Negative value: <span style="color:#ff0000">red</span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">([Total users having tickets within&nbsp;date range]&nbsp; -&nbsp;[Total users having tickets within&nbsp;<strong>Compare Date range</strong>]) /&nbsp;[Total Users based on Report Date Todate]</span></span></p>
+
+			<p><br>
+			&nbsp;</p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<ul>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having tickets within&nbsp;Report Date range]: Count all users who have</span></span>
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User Created Date &lt;= Report Date Todate and</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Have bet tickets or transfer tickets created within Report Date range</span></span></li>
+				</ul>
+				</li>
+				<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Total users having tickets within&nbsp;Compare Date range]: Count all users who have</span></span>
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User Created Date &lt;= Compare Date Todate and</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Have bet tickets or transfer tickets created within Compare Date range</span></span></li>
+				</ul>
+				</li>
+			</ul>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px">&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px">&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#333333"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><strong>2.1.2&nbsp;User&#39;s Activities</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<ul>
+	<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Fitler</span></span>
+
+	<ul>
+		<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Term</span></span>
+
+		<ul>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Control type: dropdown, multiple selection</span></span></li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Value:&nbsp;</span></span>
+			<ul>
+				<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">All (support tu check/un-check all) (default is selected)</span></span></li>
+				<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">AU - Active Users</span></span></li>
+				<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">NRU - Newly Registered Users</span></span></li>
+			</ul>
+			</li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Lost forcus action:</span></span>
+			<ul>
+				<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">When user lost focus on the Term dropdown, the chart shall be generated based on the selected Terms</span></span>
+				<ul>
+				</ul>
+				</li>
+			</ul>
+			</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Chart</span></span>
+	<ul>
+		<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">The chart shall be shown with the format as the mockup</span></span></li>
+		<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">The chart&#39;s data shall be based on the selected terms as described in <a href="#2.1.1 Total section">Total section</a></span></span></li>
+		<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">The chart is shown with X and Y axis</span></span>
+		<ul>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">X axis:&nbsp;</span></span>
+			<ul>
+				<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If Last 7 days - Daily is selected: show day of the week (ex: Sun, Mon, Tue...)</span></span></li>
+				<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If Last 30 days - Daily is selected: show date of the month (MM/DD/YYYY)</span></span></li>
+				<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">If Last 30 days - Weekly is selected: show week number</span></span></li>
+			</ul>
+			</li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Y axis: show the number/amount based on the selected Terms</span></span></li>
+		</ul>
+		</li>
+		<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">When hovering the column/line, show the toooltip with value of the selected item</span></span></li>
+	</ul>
+	</li>
+	<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">More option section:</span></span>
+	<ul>
+		<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">More option date range:</span></span>
+		<ul>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Control type: dropdown, single selection</span></span></li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Value: the same value as Report Date dropdown, please refer <a href="https://nexdev.net/projects/p100043/wiki/Marketing_report_Report_filter">this spec&nbsp;</a></span></span></li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Default value: shall be loaded default value as the selected item of Report Date</span></span></li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User can have a quick select another date range to view the statistic of the chart&nbsp;</span></span></li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">When user select another value from the dropdown and lost forcus, the chart shall be reloaded with the same selected terms, report view mode but new date range, on the the chart is reloaded, any other sections shall not be changed.</span></span></li>
+		</ul>
+		</li>
+		<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Change chart type:</span></span>
+		<ul>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User can click on either Column Chart or Line chart to view</span></span></li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Column chart is selected by default</span></span></li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+</ul>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px">&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><strong>2.2. Avg Revenue</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<ul>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">General info</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
+
+	<ul>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">The section is collapsed by default.</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">User can clicked on the icon to collapse/expand the section</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></li>
+	</ul>
+	</li>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Filter:</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
+	<ul>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Products</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
+		<ul>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Control type: dropdown, multiple selection</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Value:&nbsp;</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
+			<ul>
+				<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">All (selected by default)</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></li>
+				<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Product list</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></li>
+			</ul>
+			</li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Lost focus event:</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
+			<ul>
+				<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">When user lost focus on the Products dropdown, the chart shall be generated based on the selected products</span></span></li>
+			</ul>
+			</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#000000;">Chart</span></span></span>
+	<ul>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">The chart shall be shown with the format as the mockup</span></span></li>
+	</ul>
+	</li>
+</ul>
+
+<ul style="margin-left: 40px; list-style-type: circle;">
+	<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">The chart is shown with X and Y axis</span></span>
+
+	<ul style="list-style-type: square;">
+		<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">X axis: show product name</span></span></li>
+		<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Y axis: show the number/amount based on the selected products</span></span></li>
+	</ul>
+	</li>
+	<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">When hovering the column/line, show the toooltip with value of the selected item</span></span></li>
+	<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">The chart includes 2 columns:&nbsp;</span></span>
+	<table style="background-color:#ffffff; border-collapse:collapse; border:1px solid #bbbbbb; font-family:tahoma; margin-bottom:1em; margin-left:0px; padding:4px; width:1200px">
+		<tbody>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:30px">
+				<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff"><strong>&nbsp;&nbsp;</strong>#&nbsp; &nbsp;</span></span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:250px">
+				<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Field | Header</span></span></span></p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:230px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">Control | Format</span></span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:230px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Data sample</span></span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:300px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">Formula&nbsp;| Data Source</span></span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; width:500px">
+				<p style="margin:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#ffffff">&nbsp;Description | Remark</span></span></span></p>
+				</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">1</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">ARPPU - Paid Users</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p>&nbsp;</p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Sum of Stake within the date range] / [Total Paid Users who are created &lt;= Report Todate]</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Average stake from a paid user, compare with paid users only.</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Paid user is a user who has 1st deposit action</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Stake shall be counted from all tickets regardless of its status</span></span></li>
+				</ul>
+				</td>
+			</tr>
+			<tr>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff; text-align:center"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">2</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">ARPU - All Users</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<p>&nbsp;</p>
+
+				<p>&nbsp;</p>
+				</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">&nbsp;</td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">[Sum of Stake within the date range] / [Total Users who are created &lt;= Report Todate]</span></span></td>
+				<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+				<ul>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Average stake from a&nbsp;user, compare with all users inthe system ( based on the report date range).</span></span></li>
+					<li><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Stake shall be counted from all tickets regardless of its status</span></span></li>
+				</ul>
+				</td>
+			</tr>
+		</tbody>
+	</table>
+	<span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"> </span></span></li>
+</ul>
+
+<ul>
+	<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">More option section:</span></span>
+
+	<ul>
+		<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">More option date range:</span></span>
+
+		<ul>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Control type: dropdown, single selection</span></span></li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Value: the same value as Report Date dropdown, please refer <a href="https://nexdev.net/projects/p100043/wiki/Marketing_report_Report_filter">this spec&nbsp;</a></span></span></li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Default value: shall be loaded default value as the selected item of Report Date</span></span></li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">User can have a quick select another date range to view the statistic of the chart&nbsp;</span></span></li>
+			<li style="color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; background-color:#ffffff; text-decoration-style:initial; text-decoration-color:initial"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">When user select another value from the dropdown and lost forcus, the chart shall be reloaded with the same selected products, report view mode but new date range, on the the chart is reloaded, any other sections shall not be changed.</span></span></li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+</ul>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px">&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px">&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><a id="3. Mockup" name="3. Mockup"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#0000cd;"><strong>3. Mockup</strong></span></span></span></a></p>
+
+<ul>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Yesterday&nbsp;mode&nbsp;</span></span></li>
+</ul>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="10094" src="../rich_files/000/010/094/original/Yesterday%20mode.jpg"></p>
+
+<ul style="list-style-type: disc;">
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Last 7 days_Daily mode&nbsp;</span></span></li>
+</ul>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="10093" src="../rich_files/000/010/093/original/Last%207%20days%20-%20Daily%20-%20Barchart.jpg"></p>
+
+<ul style="list-style-type: disc;">
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Last 30&nbsp;days_Daily mode&nbsp;</span></span></li>
+</ul>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="10091" src="../rich_files/000/010/091/original/Last%2030%20days%20-%20Daily%20mode.jpg"></p>
+
+<ul style="list-style-type: disc;">
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Last 30&nbsp;days_Weekly&nbsp;mode&nbsp;</span></span></li>
+</ul>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="10092" src="../rich_files/000/010/092/original/Last%207%20days%20-%20Weekly%20mode.jpg"></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;"><span style="color:#0000cd;"><strong>3. Pemission</strong></span></span></span></p>
+
+<ul>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px;"><span style="font-family:Arial,Helvetica,sans-serif;">Add new permission to control enable/disable the report named: Marketing Report Permission&nbsp;</span></span></li>
+</ul>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+</div>
+            <div class="attachments">
+                            
+                        </div>
+
+
+
+            <div id="wiki_add_attachment">
+              <p><a onclick="$(&#39;#add_attachment_form&#39;).show(); return false;" id="attach_files_link"
+                  href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products">New file</a>
+              </p>
+              <form id="add_attachment_form" style="display:none;" enctype="multipart/form-data"
+                action="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products/add_attachment"
+                accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="✓"><input type="hidden"
+                  name="authenticity_token"
+                  value="6VGqJ1DwTdNlPFfWjbVHp3cM8z2L3QlWaqr+CAtMGHlPI9swJCBiWra6pk19aSlTqL+fGuMHLTiFFubgsCN0ZQ==">
+                <div class="box">
+                  <p><span id="attachments_fields">
+                    </span>
+                    <span class="add_attachment">
+                      <input type="file" name="attachments[dummy][file]" class="file_selector" multiple="multiple"
+                        onchange="addInputFiles(this);" data-max-file-size="15728640"
+                        data-max-file-size-message="This file cannot be uploaded because it exceeds the maximum allowed file size (15 MB)"
+                        data-max-concurrent-uploads="2" data-upload-path="/uploads.js"
+                        data-description-placeholder="Optional description">
+                      (Maximum size: 15 MB)
+                    </span><span id="cbp_images_form">
+                      <span id="cbp_image_fields"></span>
+                      <span class="add_attachment"><a
+                          href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products#"
+                          onclick="cbImagePaste.showPasteDialog(); return false;; return false;"
+                          class="add_attachment">Add picture from clipboard</a>
+                        (Maximum size: 15 MB)</span>
+                    </span>
+
+                  </p>
+                </div>
+                <input type="submit" name="commit" value="Add">
+                <a onclick="$(&#39;#add_attachment_form&#39;).hide(); return false;"
+                  href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products">Cancel</a>
+              </form>
+            </div>
+
+            <p class="other-formats">Also available in: <span><a class="pdf" rel="nofollow"
+                  href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products.pdf">PDF</a></span>
+              <span><a class="html" rel="nofollow"
+                  href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products.html">HTML</a></span>
+              <span><a class="txt" rel="nofollow"
+                  href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products.txt">TXT</a></span>
+            </p>
+
+
+            <div id="sidebarHandler">
+              <div id="hideSidebarButton" onclick="hideSideBar()"></div>
+            </div>
+
+            <div style="clear:both;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="ajax-indicator" style="display:none;"><span>Loading...</span></div>
+      <div id="ajax-modal" style="display:none;"></div>
+
+      <div id="footer">
+        <div class="bgl">
+          <div class="bgr">
+            Powered by <a href="https://www.redmine.org/">Redmine</a> © 2006-2017 Jean-Philippe Lang
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="display: none" id="custom_queries">
+    <h3>My custom queries</h3>
+    <ul class="queries">
+      <li><a class="query" href="https://nexdev.net/issues?query_id=193">My Features</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1364">Wabi Sabi Query</a></li>
+    </ul>
+    <h3>Custom queries</h3>
+    <ul class="queries">
+      <li><a class="query" href="https://nexdev.net/issues?query_id=742">All hotfixes_LastMonth</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=138">All Projects - Deployment Tickets</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=777">Alpha, NAP, ExtNAP: Closed Features &amp;
+          Hotfixes last week</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=774">Alpha, NAP, ExtNAP: Open Features &amp; Hotfix
+          - Other PMs</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1501">Alpha, NAP, ExtNAP: Release in the next 30
+          days</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=776">Alpha, NAP, ExtNAP: Release Plan in a month</a>
+      </li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1833">Audit: Orphaned Trackers</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1613">Ben Deploying Schedule</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1854">BU Assignment</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=809">Bug, Hotfix are Wont Fix or Fixed Later</a>
+      </li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=822">Business Request - Last 30 Days</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=824">Business Request: Open Features</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1614">Candy - Deploying Schedule</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1498">Candy's Reports</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=817">CSD Request - Last 30 days Report</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=803">CSD Request - Open Issues</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=858">Design Team - Open Tasks</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=44">Group By Projects</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=631">Hotfix - Updated Last Week</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=812">Hotfix for Alpha, NAP, ExtNAP</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=732">Incidents_LastMonth</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=863">Iris Team - Open Tasks</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1679">Julien - Upcoming Release</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1391">Monthly - Feature/Hotfix/Support - Data
+          Epic</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=902">NSD - Open Features</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=859">Olympus Team - Open Tasks</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=804">OPS Request - Open Issues</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1853">Orphaned Trackers</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1738">Pioneers - Task Management by Assignee</a>
+      </li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1739">Pioneers Task Management by Project</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1845">Pioneers – BU Assignment Review</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1021">PMO - Open Features without Release Date</a>
+      </li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=802">Request list - Group by Department (CSD, OPS,
+          Finance, etc.)</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1865">Sprint Meeting</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1360">Task Management</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1798">Weekly Report</a></li>
+    </ul>
+
+  </div>
+
+  <link rel="stylesheet" media="all" href="../assets/dropit.css">
+  <script src="../assets/dropit.js"></script>
+  <script src="../assets/jquery.cookie.js"></script>
+  <script src="../assets/top_menu.js"></script>
+  <script>
+    var relative_url_root = '';
+  </script>
+
+  <div style="display: none" id="spent_time_queries">
+
+
+    <a
+      href="https://nexdev.net/time_entries?utf8=%E2%9C%93&amp;f[]=spent_on&amp;op[spent_on]=%3Et-&amp;v[spent_on][]=14&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=project&amp;v[query]=last%202%20weeks%20spent%20time%20group%20by%20project">
+      Last 2 weeks spent time group by project
+    </a>
+    <a
+      href="https://nexdev.net/time_entries?utf8=%E2%9C%93&amp;f[]=spent_on&amp;op[spent_on]=w&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=user&amp;v[query]=Candy%20Spenttime">
+      Your spent time this week
+    </a>
+    <a
+      href="https://nexdev.net/time_entries?f[]=spent_on&amp;op[spent_on]=m&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=spent_on&amp;v[query]=Your%20spent%20time%20this%20month">
+      Your spent time this month
+    </a>
+    <a
+      href="https://nexdev.net/time_entries?f[]=spent_on&amp;op[spent_on]=lm&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=spent_on&amp;v[query]=Your%20spent%20time%20last%20month">
+      Your spent time last month
+    </a>
+    <a
+      href="https://nexdev.net/time_entries/report?criteria[]=user&amp;f[]=spent_on&amp;op[spent_on]=lm&amp;f[]=user_id&amp;op[user_id]=*&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=&amp;columns=day&amp;criteria[]=&amp;v[query]=Spent%20Time%20of%20All">
+      Spent Time of All
+    </a>
+
+
+  </div>
+
+  <link rel="stylesheet" media="all" href="../assets/dropit(1).css">
+  <script src="../assets/dropit(1).js"></script>
+  <script src="../assets/save_spent_time_queries.js"></script>
+  <script>
+    //<![CDATA[
+    setSelect2Filter('issue_tags', { "url": "https://nexdev.net/auto_completes/redmine_tags" });
+    //]]>
+  </script>
+
+
+
+  <!-- input field span inspired by redmine/app/views/attachments/_form.html.erb -->
+
+
+  <!-- clipboard paste dialog -->
+  <div id="cbp_paste_dlg" title="Add picture from clipboard" style="display:none">
+    <script type="text/javascript">
+      // translated labels go here (inside namespace)
+      (function (cbImagePaste, $, undefined) {
+        cbImagePaste.cbp_txt_crop_box = "crop box:  x={1}  y={2}  width={3}  height={4}";
+        cbImagePaste.cbp_txt_print = "Use PrintScreen key and then Ctrl+V.";
+        cbImagePaste.cbp_txt_select = "Use mouse to select specific part of the image.";
+        cbImagePaste.cbp_txt_deselect = "Click outside selection to deselect.";
+        cbImagePaste.cbp_txt_empty_cb = "The clipboard is empty. Try PrintScreen key again.";
+        cbImagePaste.cbp_txt_no_image_cb = "No image found in the clipboard. Try PrintScreen key again.";
+        cbImagePaste.cbp_txt_no_image_pst = "No image has been pasted yet. Insert some first.";
+        cbImagePaste.cbp_txt_too_many_files = "Cannot add another attachment. Number of file attachments allowed for one update is limited to 10.";
+        cbImagePaste.cbp_txt_wrong_browser = "Your current browser cannot paste pictures. Please use Mozilla Firefox ver. >= 5, Google Chrome ver. >= 13 or Internet Explorer ver. >= 11.";
+        cbImagePaste.cbp_txt_btn_ok = "Ok";
+        cbImagePaste.cbp_txt_btn_cancel = "Cancel";
+        cbImagePaste.cbp_txt_too_big_image = "This file cannot be uploaded because it exceeds the maximum allowed file size (15 MB)";
+        cbImagePaste.cbp_max_attach_size = 15728640;
+        cbImagePaste.cbp_max_attachments = 10;
+        cbImagePaste.cbp_min_chrome_ver = 535;
+        cbImagePaste.cbp_min_firefox_ver = 5;
+        cbImagePaste.cbp_min_ie_ver = 11;
+        cbImagePaste.cbp_act_update_id = 244;
+      }(window.cbImagePaste = window.cbImagePaste || {}, j$cbp));
+    </script>
+
+    <div id="cbp_header_box">
+      <!-- canvas id="cbp_thumbnail" width="60" height="60"></canvas -->
+      <div id="cbp_instructions">&nbsp;</div>
+    </div>
+    <div id="cbp_panel_box">
+      <!-- place for pasted image editor -->
+    </div>
+  </div>
+
+  <!-- dialog to copy image link for wiki -->
+  <div id="cbp_link_dlg" title="Copy image and thumbnail link" style="display:none">
+    <input type="text" id="cbp_image_link" readonly="">
+    <p></p>
+    <input type="text" id="cbp_thumbnail_link" readonly="">
+  </div>
+
+  <script type="text/javascript">
+    if (field_formats === undefined) {
+      var field_formats = ['people']
+      var contact_filter_urls = { 'people': "/people/new/autocomplete_for_manager" };
+    } else {
+      field_formats.push('people');
+      contact_filter_urls['people'] = "/people/new/autocomplete_for_manager";
+    }
+  </script>
+
+
+
+
+</body>
+
+</html>

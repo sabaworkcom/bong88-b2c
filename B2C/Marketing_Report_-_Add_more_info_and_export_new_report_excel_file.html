@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Marketing_Report_-_Add_more_info_and_export_new_report_excel_file</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="description" content="Redmine">
+  <meta name="keywords" content="issue,bug,tracker">
+  <meta name="csrf-param" content="authenticity_token">
+  <meta name="csrf-token"
+    content="6VGqJ1DwTdNlPFfWjbVHp3cM8z2L3QlWaqr+CAtMGHlPI9swJCBiWra6pk19aSlTqL+fGuMHLTiFFubgsCN0ZQ==">
+  <link rel="shortcut icon" href="https://nexdev.net/favicon.ico">
+  <link rel="stylesheet" media="all" href="../assets/jquery-ui-1.11.0.css">
+  <link rel="stylesheet" media="all" href="../assets/application.css">
+  <link rel="stylesheet" media="all" href="../assets/responsive.css">
+
+  <script src="../assets/jquery-1.11.1-ui-1.11.0-ujs-3.1.4.js"></script>
+  <script src="../assets/application.js"></script>
+  <script src="../assets/responsive.js"></script>
+  <script>
+    //<![CDATA[
+    $(window).load(function () { warnLeavingUnsaved('The current page contains unsaved text that will be lost if you leave this page.'); });
+    //]]>
+  </script>
+  <script src="../assets/theme.js"></script>
+
+  <link rel="stylesheet" media="screen" href="../assets/hint.css">
+  <link rel="stylesheet" media="screen" href="../assets/a_common_styles.css">
+  <link rel="stylesheet" media="screen" href="../assets/rmp_settings.css">
+  <script src="../assets/utils.js"></script>
+
+
+
+
+
+
+  <script src="../assets/select2.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/select2.css">
+  <script src="../assets/a_common_libs.js"></script>
+  <script src="../assets/select2_extentions.js"></script>
+
+
+
+
+
+
+  <script type="text/javascript">
+    RMPlus.Utils = (function (my) {
+      var my = my || {};
+
+      my.combobox_placeholder = 'Please, enter or select data';
+      my.combobox_404 = '404 error, URL not found';
+      my.combobox_error = 'Server error, please try again later';
+      my.relative_url_root = '';
+      my.redmine_version = '3.3.3.stable';
+      my.mobile = false
+
+      my.locale = {
+        clearButton: 'Clear',
+        closeButton: 'Close',
+        monthNames: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        quarterNames: ["I qr.", "II qr.", "III qr.", "IV qr."]
+      };
+
+      return my;
+    })(RMPlus.Utils || {});
+  </script>
+
+
+
+
+  <script src="../assets/layout_enhance.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/layout_enhance.css">
+  <link rel="stylesheet" media="screen" href="../assets/redmine_agile.css">
+  <link rel="stylesheet" media="screen" href="../assets/redmine_dmsf.css">
+  <link rel="stylesheet" media="screen" href="../assets/select2.min.css">
+  <script src="../assets/select2.min.js"></script>
+  <script src="../assets/redmine_dmsf.js"></script>
+  <script src="../assets/attachments_dmsf.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/vs.css">
+  <link rel="stylesheet" media="screen" href="../assets/fixes.css">
+  <script src="../assets/highlight.pack.min.js"></script>
+  <script src="../assets/loader.js"></script>
+  <script src="../assets/issue-history-tabs.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/issue_templates.css">
+  <link rel="stylesheet" media="screen" href="../assets/questions.css">
+  <link rel="stylesheet" media="screen" href="../assets/spent_time_query.css">
+  <script src="../assets/slides.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/style.css">
+  <link rel="stylesheet" media="all" href="../assets/sidebar_hide.css">
+  <script src="../assets/sidebar_hide.js"></script>
+  <link rel="stylesheet" media="all" href="../assets/jquery.Jcrop-0.9.12.min.css">
+  <link rel="stylesheet" media="all" href="../assets/clipboard_image_paste.css">
+  <script src="../assets/jcrop-0.9.12-p1.min.js"></script>
+  <script src="../assets/clipboard_image_paste.js"></script>
+  <script type="text/javascript">
+    var j$cbp = $;
+  </script>
+  <script src="../assets/checklists.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/checklists.css">
+  <link rel="stylesheet" media="screen" href="../assets/redmine_people.css">
+  <script src="../assets/people_select2.js"></script>
+  <!-- page specific tags -->
+  <script src="../assets/attachments.js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/redmine_tags.css">
+  <script src="../assets/redmine_tags.js"></script>
+  <script src="../assets/select2(1).js"></script>
+  <link rel="stylesheet" media="screen" href="../assets/select2(1).css">
+  <script src="../assets/select2_helpers.js"></script>
+</head>
+
+<body class="theme-A1 project-nap-accounting-report controller-wiki action-show">
+
+  <div id="wrapper">
+
+    <div class="flyout-menu js-flyout-menu">
+
+
+      <div class="flyout-menu__search">
+        <form action="https://nexdev.net/projects/nap-accounting-report/search" accept-charset="UTF-8" method="get">
+          <input name="utf8" type="hidden" value="✓">
+          <input type="hidden" name="wiki_pages" value="1">
+          <label class="search-magnifier search-magnifier--flyout" for="flyout-search">⚲</label>
+          <input type="text" name="q" id="flyout-search" class="small js-search-input" placeholder="Search">
+        </form>
+      </div>
+
+      <div class="flyout-menu__avatar ">
+        <a href="https://nexdev.net/users/17"><img default="default" rating="PG" alt="" title="" class="gravatar"
+            ssl="false" width="80" height="80" src="../assets/ronny.nguyen.jpg"></a>
+        <a href="https://nexdev.net/people/17">ronny.nguyen</a>
+      </div>
+
+      <h3>Project</h3>
+      <span class="js-project-menu"></span>
+
+      <h3>General</h3>
+      <span class="js-general-menu"></span>
+
+      <span class="js-sidebar flyout-menu__sidebar"></span>
+
+      <h3>Profile</h3>
+      <span class="js-profile-menu"></span>
+
+    </div>
+
+    <div id="wrapper2">
+      <div id="wrapper3">
+        <div id="top-menu" style="visibility: visible;">
+          <div id="account">
+            <ul class="dropit">
+              <li><a class="my-account" href="https://nexdev.net/my/account">My account</a></li>
+              <li><a class="logout" rel="nofollow" data-method="post" href="https://nexdev.net/logout">Sign out</a></li>
+            </ul>
+          </div>
+          <div id="loggedas"><img id="toggle_img" src="../assets/navigation-up.png"
+              style="     position: absolute;     z-index: 99999;     right: 310px;     top: -3px;     width: 30px;     cursor: pointer 	">Logged
+            in as <a href="https://nexdev.net/people/17">ronny.nguyen</a></div>
+          <ul class="dropit">
+            <li><a class="home" href="https://nexdev.net/welcome">Home</a></li>
+            <li><a class="my-page" href="https://nexdev.net/my/page">My page</a></li>
+            <li><a class="projects" href="https://nexdev.net/projects">Projects</a></li>
+            <li class="dropit-trigger"><a class="custom-queries-menu"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products#">Custom queries
+                ▽</a>
+              <ul class="queries dropit-submenu dropit" style="display: none;">
+                <li><a class="query" href="https://nexdev.net/issues?query_id=742">All hotfixes_LastMonth</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=138">All Projects - Deployment Tickets</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=777">Alpha, NAP, ExtNAP: Closed Features
+                    &amp; Hotfixes last week</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=774">Alpha, NAP, ExtNAP: Open Features
+                    &amp; Hotfix - Other PMs</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1501">Alpha, NAP, ExtNAP: Release in the
+                    next 30 days</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=776">Alpha, NAP, ExtNAP: Release Plan in a
+                    month</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1833">Audit: Orphaned Trackers</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1613">Ben Deploying Schedule</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1854">BU Assignment</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=809">Bug, Hotfix are Wont Fix or Fixed
+                    Later</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=822">Business Request - Last 30 Days</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=824">Business Request: Open Features</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1614">Candy - Deploying Schedule</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1498">Candy's Reports</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=817">CSD Request - Last 30 days Report</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=803">CSD Request - Open Issues</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=858">Design Team - Open Tasks</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=44">Group By Projects</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=631">Hotfix - Updated Last Week</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=812">Hotfix for Alpha, NAP, ExtNAP</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=732">Incidents_LastMonth</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=863">Iris Team - Open Tasks</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1679">Julien - Upcoming Release</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1391">Monthly - Feature/Hotfix/Support -
+                    Data Epic</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=902">NSD - Open Features</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=859">Olympus Team - Open Tasks</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=804">OPS Request - Open Issues</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1853">Orphaned Trackers</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1738">Pioneers - Task Management by
+                    Assignee</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1739">Pioneers Task Management by
+                    Project</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1845">Pioneers – BU Assignment Review</a>
+                </li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1021">PMO - Open Features without Release
+                    Date</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=802">Request list - Group by Department
+                    (CSD, OPS, Finance, etc.)</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1865">Sprint Meeting</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1360">Task Management</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1798">Weekly Report</a></li>
+              </ul>
+            </li>
+            <li class="dropit-trigger"><a class="my-queries-menu"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products#">My queries
+                ▽</a>
+              <ul class="queries dropit-submenu dropit" style="display: none;">
+                <li><a class="query" href="https://nexdev.net/issues?query_id=193">My Features</a></li>
+                <li><a class="query" href="https://nexdev.net/issues?query_id=1364">Wabi Sabi Query</a></li>
+              </ul>
+            </li>
+            <li><a class="people" href="https://nexdev.net/people">People</a></li>
+            <li class="dropit-trigger"><a class="spent-time-query"
+                href="https://nexdev.net/projects/House_Win_Loss_by_Products/spent_time_query">Spent time queries ▽</a>
+              <ul class="dropit-submenu dropit" style="display: none;">
+                <li><a
+                    href="https://nexdev.net/time_entries?utf8=%E2%9C%93&amp;f[]=spent_on&amp;op[spent_on]=%3Et-&amp;v[spent_on][]=14&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=project&amp;v[query]=last%202%20weeks%20spent%20time%20group%20by%20project">
+                    Last 2 weeks spent time group by project
+                  </a></li>
+                <li><a
+                    href="https://nexdev.net/time_entries?utf8=%E2%9C%93&amp;f[]=spent_on&amp;op[spent_on]=w&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=user&amp;v[query]=Candy%20Spenttime">
+                    Your spent time this week
+                  </a></li>
+                <li><a
+                    href="https://nexdev.net/time_entries?f[]=spent_on&amp;op[spent_on]=m&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=spent_on&amp;v[query]=Your%20spent%20time%20this%20month">
+                    Your spent time this month
+                  </a></li>
+                <li><a
+                    href="https://nexdev.net/time_entries?f[]=spent_on&amp;op[spent_on]=lm&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=spent_on&amp;v[query]=Your%20spent%20time%20last%20month">
+                    Your spent time last month
+                  </a></li>
+                <li><a
+                    href="https://nexdev.net/time_entries/report?criteria[]=user&amp;f[]=spent_on&amp;op[spent_on]=lm&amp;f[]=user_id&amp;op[user_id]=*&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=&amp;columns=day&amp;criteria[]=&amp;v[query]=Spent%20Time%20of%20All">
+                    Spent Time of All
+                  </a></li>
+              </ul>
+            </li>
+            <li><a class="WorkLoad" href="https://nexdev.net/work_load/show">Workload</a></li>
+            <li><a class="questions" href="https://nexdev.net/questions">Help &amp; Support</a></li>
+          </ul>
+        </div>
+
+        <div id="header">
+
+          <a href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products#"
+            class="mobile-toggle-button js-flyout-menu-toggle-button"></a>
+
+          <div id="main-menu" class="tabs">
+            <ul>
+              <li><a class="overview" href="https://nexdev.net/projects/nap-accounting-report">Overview</a></li>
+              <li><a class="activity" href="https://nexdev.net/projects/nap-accounting-report/activity">Activity</a>
+              </li>
+              <li><a class="s2b-lists"
+                  href="https://nexdev.net/lists/index?project_id=nap-accounting-report">Taskboard</a></li>
+              <li><a class="roadmap" href="https://nexdev.net/projects/nap-accounting-report/roadmap">Roadmap</a></li>
+              <li><a class="issues" href="https://nexdev.net/projects/nap-accounting-report/issues">Issues</a></li>
+              <li><a accesskey="7" class="new-issue"
+                  href="https://nexdev.net/projects/nap-accounting-report/issues/new">New issue</a></li>
+              <li><a class="gantt" href="https://nexdev.net/projects/nap-accounting-report/issues/gantt">Gantt</a></li>
+              <li><a class="agile" href="https://nexdev.net/projects/nap-accounting-report/agile/board">Agile</a></li>
+              <li><a class="agile-backlog"
+                  href="https://nexdev.net/projects/nap-accounting-report/agile_versions">Backlog</a></li>
+              <li><a class="calendar"
+                  href="https://nexdev.net/projects/nap-accounting-report/issues/calendar">Calendar</a></li>
+              <li><a class="news" href="https://nexdev.net/projects/nap-accounting-report/news">News</a></li>
+              <li><a class="dmsf" href="https://nexdev.net/projects/nap-accounting-report/dmsf">DMSF</a></li>
+              <li><a class="documents" href="https://nexdev.net/projects/nap-accounting-report/documents">Documents</a>
+              </li>
+              <li><a class="wiki selected" href="https://nexdev.net/projects/nap-accounting-report/wiki">Wiki</a></li>
+              <li><a class="settings" href="https://nexdev.net/projects/nap-accounting-report/settings">Settings</a>
+              </li>
+            </ul>
+            <div class="tabs-buttons" style="display:none;">
+              <button class="tab-left" onclick="moveTabLeft(this); return false;"></button>
+              <button class="tab-right" onclick="moveTabRight(this); return false;"></button>
+            </div>
+          </div>
+        </div>
+
+        <div id="main" class="" style="visibility: visible;">
+          <div id="sidebar">
+
+            <h3>Wiki</h3>
+            <ul>
+              <li><a href="https://nexdev.net/projects/nap-accounting-report/wiki">Start page</a></li>
+              <li><a href="https://nexdev.net/projects/nap-accounting-report/wiki/index">Index by title</a></li>
+              <li><a href="https://nexdev.net/projects/nap-accounting-report/wiki/date_index">Index by date</a></li>
+            </ul>
+
+
+
+          </div>
+
+          <div id="content">
+
+            <div class="contextual">
+              <a class="icon icon-add" data-remote="true"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/new">New wiki page</a>
+              <a class="icon icon-edit" accesskey="e"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products/edit">Edit</a>
+              <a class="wiki_page-1840-watcher icon icon-fav-off" data-remote="true" rel="nofollow" data-method="post"
+                href="https://nexdev.net/watchers/watch?object_id=1840&amp;object_type=wiki_page">Watch</a>
+              <a class="icon icon-lock" rel="nofollow" data-method="post"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products/protect?protected=1">Lock</a>
+
+              <a class="icon icon-move"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products/rename">Rename</a>
+
+              <a class="icon icon-history"
+                href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products/history">History</a>
+            </div>
+
+
+
+            <div class="wiki wiki-page"><p style="border-bottom:0px; -webkit-text-stroke-width:0px; padding:2px 10px 1px 0px; margin:0px 0px 10px; text-align:center"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="color:#000000"><span style="font-size:36px"><strong><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Marketing Report</span></span></span></span></span></span></span></span></span></span></span></span></span>&nbsp;- Phase 3.1</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<hr>
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:14px"><span style="font-family:arial"><strong>Revision History</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<table style="border-collapse:collapse; margin-bottom:1em; border:1px solid #bbbbbb; padding:4px; color:#333333; font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size:12px; font-style:normal; font-variant-ligatures:normal; font-variant-caps:normal; font-weight:400; letter-spacing:normal; orphans:2; text-align:start; text-transform:none; white-space:normal; widows:2; word-spacing:0px; -webkit-text-stroke-width:0px; text-decoration-style:initial; text-decoration-color:initial; background-color:#ffffff">
+	<tbody>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:90px">
+			<p style="margin:0px"><span style="color:#ffffff"><span style="font-family:tahoma">Date</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:90px">
+			<p style="margin:0px"><span style="color:#ffffff"><span style="font-family:tahoma">Version</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:350px">
+			<p style="margin:0px"><span style="color:#ffffff"><span style="font-family:tahoma">Description</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:90px">
+			<p style="margin:0px"><span style="color:#ffffff"><span style="font-family:tahoma">Feature #</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:120px">
+			<p style="margin:0px"><span style="color:#ffffff"><span style="font-family:tahoma">BA</span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#0095cc; text-align:center; width:120px">
+			<p style="margin:0px"><span style="color:#ffffff"><span style="font-family:tahoma">PM</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">
+			<p style="margin:0px"><span style="font-family:tahoma">20 Oct 2020</span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">
+			<p style="margin:0px">&nbsp;</p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p style="margin:0px"><span style="font-family:tahoma">Create the specification</span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">
+			<p style="margin:0px"><span style="font-family:tahoma">#143879&nbsp;</span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">
+			<p style="margin:0px"><font face="tahoma">Jodie Bui</font></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><span style="font-family:tahoma">26 Oct 2020</span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">Add new option to hide Compare Date&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><span style="font-family:tahoma">#143879&nbsp;</span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><font face="tahoma">Jodie Bui</font></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">01 Mar 2021</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">Update MTD: date range from beginning of yesterday&#39;s month to yesterday</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">#150398</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><font face="tahoma">Jodie Bui</font></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">01 Sep 2021</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p>Change group domains</p>
+
+			<p>Registration Details section in Excel file: remove From &lt;official launch date&gt; column and rows with value = 0</p>
+
+			<p>&nbsp;</p>
+
+			<p>Replace &quot;<span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of users claiming&quot; by bonus type instead of bonus code</span></span></span></span></span></span></p>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">#159910</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><font face="tahoma">Jodie Bui</font></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><span style="color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none;">16 Nov, 2021</span></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">
+			<p style="margin: 0px; color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Changes on AU term to get list of members having bet tickets</p>
+
+			<p style="margin: 0px; color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Changes on report&#39;s excel file&nbsp;</p>
+
+			<ul>
+				<li style="margin: 0px; color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Remove Total Users row</li>
+				<li style="margin: 0px; color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Remove From Official Launch Date column</li>
+				<li style="margin: 0px; color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Add &quot;<span style="color: rgb(51, 51, 51); font-family: &quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: nowrap; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;"><span style="background-color:#ffffff;">Total bonus claimants</span></span>&quot;</li>
+			</ul>
+			</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">#164724</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><font face="tahoma">Jodie Bui</font></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+		<tr>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">18 May, 2022</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">&nbsp;</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; background-color:#ffffff">Hide RR and CR on Report UI and excel file when Report Date Range filter is only one date</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">#172917</td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff"><font face="tahoma">Jodie Bui</font></td>
+			<td style="border:1px solid #bbbbbb; padding:4px; text-align:center; background-color:#ffffff">Ben Nguyen</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px">&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:16px"><span style="font-family:arial"><strong>Contents</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-family:tahoma"><a href="https://nexdev.net/projects/p100043/wiki/NovaCash_Marketing_Report#1I" style="color:#005782; text-decoration:none; overflow-wrap:break-word">I. Introduction</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-family:tahoma"><a href="https://nexdev.net/projects/p100043/wiki/NovaCash_Marketing_Report#2I" style="color:#005782; text-decoration:none; overflow-wrap:break-word">II. Specific Requirements</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<hr>
+<p>&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:14px">&nbsp;<span style="color:#b22222"><span style="font-family:arial"><strong>I. Introduction</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-family:tahoma">For overview of the report, please refer&nbsp;<a href="https://nexdev.net/projects/p100043/wiki/NovaCash_Marketing_Report" style="color:#005782; text-decoration:none; overflow-wrap:break-word">this spec</a></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:14px"><span style="color:#b22222"><span style="font-family:arial"><strong>II. Specifiec Requirements</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="color:#0000cd"><span style="font-size:12px"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:14px"><span style="font-family:arial"><strong>1. Change on excel file</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<ul>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:12px"><span style="color:#333333"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-family:tahoma">Format of the excel file should be changed as below:&nbsp;</span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span>
+
+	<table style="border-collapse: collapse; border: none; width: 10%;" width="1426">
+		<colgroup>
+			<col style="width:216pt" width="287">
+			<col style="width:334pt" width="445">
+			<col style="width:228pt" width="303">
+			<col style="width:198pt" width="263">
+			<col span="2" style="width:48pt" width="64">
+		</colgroup>
+		<tbody>
+			<tr height="39" style="height:29.0pt">
+				<td class="xl65" height="39" style="border: 0.5pt solid rgb(191, 191, 191); height: 29pt; width: 20%; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: bottom; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl68" style="border-top: 0.5pt solid rgb(191, 191, 191); border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; background: rgb(22, 54, 92); border-left: none; width: 30%; text-align: center; vertical-align: middle; white-space: normal; padding-top: 1px; padding-right: 1px; padding-left: 1px;"><span style="font-size:11pt"><span style="color:white"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&lt;From Date&gt; - &lt;To Date&gt;<br>
+				(MM/DD/YYYY)</span></span></span></span></span></span></td>
+				<td class="xl69" style="border-top: 0.5pt solid rgb(191, 191, 191); border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; background: rgb(22, 54, 92); border-left: none; width: 30%; text-align: center; vertical-align: middle; padding-top: 1px; padding-right: 1px; padding-left: 1px; white-space: nowrap;"><span style="font-size:11pt"><span style="color:white"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">MTD</span></span></span></span></span></span></td>
+				<td class="xl69" style="border-top: 0.5pt solid rgb(191, 191, 191); border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; background: rgb(22, 54, 92); border-left: none; width: 10%; text-align: center; vertical-align: middle; padding-top: 1px; padding-right: 1px; padding-left: 1px; white-space: nowrap;">
+				<p><s><span style="font-size:11pt"><span style="color:white"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">From &lt;Official Launch Date&gt;</span></span></span></span></span></span></s></p>
+
+				<p><s><span style="font-size:11pt"><span style="color:white"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">(MM/DD/YYYY)</span></span></span></span></span></span></s></p>
+				</td>
+				<td class="xl69" style="border-top: 0.5pt solid rgb(191, 191, 191); border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; background: rgb(184, 204, 228); border-left: none; width: 10%; text-align: center; vertical-align: middle; padding-top: 1px; padding-right: 1px; padding-left: 1px; white-space: nowrap;"><span style="color:#000000;"><span style="font-size:11pt"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Remark</span></span></span></span></span></span></td>
+				<td style="border:none; width:48pt; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap" width="64">&nbsp;</td>
+				<td class="xl70" style="border:none; background:#b8cce4; width:48pt; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap" width="64"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Remark</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total Users</span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total users in system from the official launch date to To Date</span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total users in system from the official launch date to To Date of MTD</span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: right; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No support</span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; text-align:right; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">
+				<p style="text-align: left;"><s>- Change Report From Date, get from official launch date.&nbsp;</s></p>
+
+				<p style="text-align: left;"><s>- Fomular: Change the beginning date:</s></p>
+
+				<p style="text-align: left;"><s>&nbsp; &nbsp; &nbsp;+ N8G: 09/12/2020</s></p>
+
+				<p style="text-align: left;"><s>&nbsp; &nbsp; &nbsp;+ N8B: 08/14/2020</s></p>
+
+				<p style="text-align: left;"><s>&nbsp; &nbsp; &nbsp;+ N88: get all in system&nbsp;</s></p>
+				</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">1</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">NRU - Newly Registered Users</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total users registered within Report Date Range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Same as the previous column with MTD range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: right; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No support</span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: bottom; white-space: nowrap;">- No change</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">4</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Active Users</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;">
+				<p><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total users having bet tickets (regardless of ticket status) within Report Date Range</span></span></span></span></span></span></p>
+
+				<p><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Bet ticket: include&nbsp;normal ticket, free spin, free bet, jackpot..., not include transfer/&nbsp;deposit/withdraw</span></span></span></span></span></span></p>
+				</td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Same as the previous column with MTD range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: right; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No support</span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: bottom; white-space: nowrap;">- No change</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">2</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">No. of users claiming &lt;description of bonus(bonus name) Bonus Type&gt;&nbsp;</span></span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">No. of users claiming &lt;bonus type&gt; within Report Date Range</span></span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">Same as the previous column with MTD range</span></span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: right; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No support</span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: bottom; white-space: nowrap;"><s>- Change bonus code to description</s></td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">5</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">&hellip;</span></span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">No. of users claiming &lt;bonus type&gt; within Report Date Range</span></span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">Same as the previous column with MTD range</span></span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: right; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No support</span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: bottom; white-space: nowrap;">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+			</tr>
+			<tr>
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="background-color:#ffff00;">Total bonus claimants</span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="background-color:#ffff00;">Total users who claimed bonus within Report Date Range</span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">Same as the previous column with MTD range</span></span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: right; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;">&nbsp;</td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: bottom; white-space: nowrap;">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total bonus amount claimed</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total bonus amount claimed within Report Date Range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Same as the previous column with MTD range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: right; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No support</span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: bottom; white-space: nowrap;">- No change</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">7</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of deposit users</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of distinct users deposited money within Report Date Range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Same as the previous column with MTD range</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;Same as the previous column with the diference date range</span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">
+				<p>- New row, to get distinct number of users who deposited/first deposit money within date range</p>
+
+				<p>- <u>Ex</u>: member A:</p>
+
+				<p>&nbsp; &nbsp; &nbsp; &nbsp; + On 01 Oct: First Deposit money</p>
+
+				<p>&nbsp; &nbsp; &nbsp; &nbsp; + On 09&nbsp;Oct: Deposit money</p>
+
+				<p>&nbsp; &nbsp; &nbsp; &nbsp; member B:</p>
+
+				<p>&nbsp; &nbsp; &nbsp; &nbsp; + On 15&nbsp;Oct: Deposit money</p>
+
+				<p>The report with reprot date range from 01 Oct - 30 Oct wil be:</p>
+
+				<p>&nbsp; &nbsp; &nbsp; &nbsp; + No. of deposit users: 2<br>
+				&nbsp; &nbsp; &nbsp; &nbsp; + No. of FTD users: 1</p>
+				</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td class="xl71" style="border:none; text-align:right; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">new</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of FTD users&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of users having First Deposit action within Report Date Range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Same as the previous column with MTD range</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;Same as the previous column with the diference date range</span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">- New row, to get number of users who have first deposit actoion within date range</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">3</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of withdrawal users</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of distinct users withdrawn money within Report Date Range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Same as the previous column with MTD range</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;Same as the previous column with the diference date range</span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">- Rename</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">11</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total deposit amount</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total deposit amount within Report Date Range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Same as the previous column with MTD range</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;Same as the previous column with the diference date range</span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">
+				<p>- Rename</p>
+
+				<p>- Note: Deposit amount include both normal deposit amount action and first deposit amount</p>
+				</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">8</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total FTD amount</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total FTD amount within Report Date Range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Same as the previous column with MTD range</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;Same as the previous column with the diference date range</span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">- Rename</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">9</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total withdrawal amount</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total&nbsp; withdrawal amount within Report Date Range</span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Same as the previous column with MTD range</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;Same as the previous column with the diference date range</span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">- Rename</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">10</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">CR - Churn Rate</span></span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">CR rate within the date range&nbsp;</span></span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-top: none; border-left: none; border-image: initial; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">Same as the previous column with MTD range</span></span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: right; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No support</span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: bottom; white-space: nowrap;">
+				<p style="text-align: left;">This term, will be hidden if Report Date Range is only one date.</p>
+
+				<p style="text-align: left;">&nbsp;</p>
+
+				<p style="text-align: left;"><s>- Change Report From Date, get from official launch date.&nbsp;</s></p>
+
+				<p style="text-align: left;"><s>- Fomular: Change the beginning date:</s></p>
+
+				<p style="text-align: left;"><s>&nbsp; &nbsp; &nbsp;+ N8G: 09/12/2020</s></p>
+
+				<p style="text-align: left;"><s>&nbsp; &nbsp; &nbsp;+ N8B: 08/14/2020</s></p>
+
+				<p style="text-align: left;"><s>&nbsp; &nbsp; &nbsp;+ N88: get all in system</s></p>
+				</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">12</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">RR - Retention Rate</span></span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">RR rate within the date range</span></span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-top: none; border-left: none; border-image: initial; text-align: left; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="background-color:#ffff00;">Same as the previous column with MTD range</span></span></span></span></span></span></span></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; text-align: right; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No support</span></span></span></span></span></span></s></td>
+				<td class="xl66" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: bottom; white-space: nowrap;">
+				<p style="text-align: left;">This term, will be hidden if Report Date Range is only one date.</p>
+
+				<p style="text-align: left;">&nbsp;</p>
+
+				<p style="text-align: left;"><s>- Change Report From Date, get from official launch date.&nbsp;</s></p>
+
+				<p style="text-align: left;"><s>- Fomular: Change the beginning date:</s></p>
+
+				<p style="text-align: left;"><s>&nbsp; &nbsp; &nbsp;+ N8G: 09/12/2020</s></p>
+
+				<p style="text-align: left;"><s>&nbsp; &nbsp; &nbsp;+ N8B: 08/14/2020</s></p>
+
+				<p style="text-align: left;"><s>&nbsp; &nbsp; &nbsp;+ N88: get all in system</s></p>
+				</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">13</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-left: 0.5pt solid rgb(191, 191, 191); border-image: initial; height: 14.5pt; border-top: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; border-top: none; border-left: none; padding-top: 1px; padding-right: 1px; padding-left: 1px; vertical-align: middle; white-space: nowrap;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+			</tr>
+			<tr height="39" style="height:29.0pt">
+				<td class="xl67" height="39" style="border:0.5pt solid #bfbfbf; height:29.0pt; border-top:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="font-weight:700"><span style="color:black"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Registration Details</span></span></span></span></span></span></td>
+				<td class="xl68" style="border:0.5pt solid #bfbfbf; background:#16365c; border-top:none; border-left:none; width:334pt; text-align:center; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="445"><span style="font-size:11pt"><span style="color:white"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&lt;From Date&gt; - &lt;To Date&gt;<br>
+				(MM/DD/YYYY)</span></span></span></span></span></span></td>
+				<td class="xl69" style="border:0.5pt solid #bfbfbf; background:#16365c; border-top:none; border-left:none; text-align:center; vertical-align:middle; padding-top:1px; padding-right:1px; padding-left:1px; white-space:nowrap"><span style="font-size:11pt"><span style="color:white"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">MTD</span></span></span></span></span></span></td>
+				<td class="xl69" style="border:0.5pt solid #bfbfbf; background:#16365c; border-top:none; border-left:none; text-align:center; vertical-align:middle; padding-top:1px; padding-right:1px; padding-left:1px; white-space:nowrap">
+				<p><s><span style="font-size:11pt"><span style="color:white"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">From &lt;Official Launch Date&gt;</span></span></span></span></span></span></s></p>
+
+				<p><s><span style="font-size:11pt"><span style="color:white"><span style="font-weight:700"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">(MM/DD/YYYY)</span></span></span></span></span></span></s></p>
+				</td>
+				<td class="xl69" style="border-right: 0.5pt solid rgb(191, 191, 191); border-bottom: 0.5pt solid rgb(191, 191, 191); border-image: initial; background-image: initial; background-position: initial; background-size: initial; background-repeat: initial; background-attachment: initial; background-origin: initial; background-clip: initial; border-top: none; border-left: none; text-align: center; vertical-align: middle; padding-top: 1px; padding-right: 1px; padding-left: 1px; white-space: nowrap;">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td align="right" style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">14</span></span></span></span></span></span></td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border:0.5pt solid #bfbfbf; height:14.5pt; border-top:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&lt;Signup URL&gt;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border:0.5pt solid #bfbfbf; height:14.5pt; border-top:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+			</tr>
+			<tr height="19" style="height:14.5pt">
+				<td class="xl65" height="19" style="border:0.5pt solid #bfbfbf; height:14.5pt; border-top:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap"><s><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></s></td>
+				<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+				<td style="border:none; padding-top:1px; padding-right:1px; padding-left:1px; vertical-align:bottom; white-space:nowrap">&nbsp;</td>
+			</tr>
+		</tbody>
+	</table>
+	</li>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;">Change description:
+	<ul>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;">Change row title&nbsp;
+		<table style="border-collapse:collapse; width:460pt; border:none" width="613">
+			<colgroup>
+				<col style="width:196pt" width="261">
+				<col style="width:264pt" width="352">
+			</colgroup>
+			<tbody>
+				<tr height="24" style="height:18.0pt">
+					<td class="xl66" height="24" style="border:none; background:#b8cce4; height:18.0pt; width:196pt; text-align:center; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="261"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Current name</span></span></span></span></span></span></td>
+					<td class="xl67" style="border:0.5pt solid #bfbfbf; background:#b8cce4; width:264pt; text-align:center; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="352"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">New name</span></span></span></span></span></span></td>
+				</tr>
+				<tr height="24" style="height:18.0pt">
+					<td class="xl65" height="24" style="border:0.5pt solid #bfbfbf; height:18.0pt; border-top:none; width:196pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="261"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="font-variant-ligatures:normal; text-align:start; -webkit-text-stroke-width:0px"><span style="font-variant-caps:normal"><span style="orphans:2"><span style="widows:2"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">No. of users claiming &lt;bonus type&gt;</span></span></span></span></span></span></span></span></span></span></span></span></td>
+					<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; width:264pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="352"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of users claiming &lt;<s>description of bonus</s> bonus type&gt;&nbsp;</span></span></span></span></span></span></td>
+				</tr>
+				<tr height="24" style="height:18.0pt">
+					<td class="xl65" height="24" style="border:0.5pt solid #bfbfbf; height:18.0pt; border-top:none; width:196pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="261"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">&nbsp;</span></span></span></span></span></span></td>
+					<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; width:264pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="352"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of deposit users</span></span></span></span></span></span></td>
+				</tr>
+				<tr height="24" style="height:18.0pt">
+					<td class="xl65" height="24" style="border:0.5pt solid #bfbfbf; height:18.0pt; border-top:none; width:196pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="261">&nbsp;</td>
+					<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; width:264pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="352"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of FTD users&nbsp;</span></span></span></span></span></span></td>
+				</tr>
+				<tr height="24" style="height:18.0pt">
+					<td class="xl65" height="24" style="border:0.5pt solid #bfbfbf; height:18.0pt; border-top:none; width:196pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="261"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="font-variant-ligatures:normal; text-align:start; -webkit-text-stroke-width:0px"><span style="font-variant-caps:normal"><span style="orphans:2"><span style="widows:2"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Total Withdrawal Users</span></span></span></span></span></span></span></span></span></span></span></span></td>
+					<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; width:264pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="352"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of withdrawal users</span></span></span></span></span></span></td>
+				</tr>
+				<tr height="24" style="height:18.0pt">
+					<td class="xl65" height="24" style="border:0.5pt solid #bfbfbf; height:18.0pt; border-top:none; width:196pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="261"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="font-variant-ligatures:normal; text-align:start; -webkit-text-stroke-width:0px"><span style="font-variant-caps:normal"><span style="orphans:2"><span style="widows:2"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Total Deposit Amount</span></span></span></span></span></span></span></span></span></span></span></span></td>
+					<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; width:264pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="352"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total deposit amount</span></span></span></span></span></span></td>
+				</tr>
+				<tr height="24" style="height:18.0pt">
+					<td class="xl65" height="24" style="border:0.5pt solid #bfbfbf; height:18.0pt; border-top:none; width:196pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="261"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="font-variant-ligatures:normal; text-align:start; -webkit-text-stroke-width:0px"><span style="font-variant-caps:normal"><span style="orphans:2"><span style="widows:2"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Total First Deposit</span></span></span></span></span></span></span></span></span></span></span></span></td>
+					<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; width:264pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="352"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total FTD amount</span></span></span></span></span></span></td>
+				</tr>
+				<tr height="24" style="height:18.0pt">
+					<td class="xl65" height="24" style="border:0.5pt solid #bfbfbf; height:18.0pt; border-top:none; width:196pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="261"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif"><span style="font-variant-ligatures:normal; text-align:start; -webkit-text-stroke-width:0px"><span style="font-variant-caps:normal"><span style="orphans:2"><span style="widows:2"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial">Total Withdrawal Amount</span></span></span></span></span></span></span></span></span></span></span></span></td>
+					<td class="xl65" style="border:0.5pt solid #bfbfbf; border-top:none; border-left:none; width:264pt; vertical-align:middle; white-space:normal; padding-top:1px; padding-right:1px; padding-left:1px" width="352"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Total withdrawal amount</span></span></span></span></span></span></td>
+				</tr>
+			</tbody>
+		</table>
+		</li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;">Change on the beginning date
+		<ul>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;">Beginning date is changed based on selected brand
+			<ul>
+				<li style="text-align: start; -webkit-text-stroke-width: 0px;">N8G: 09/12/2020</li>
+				<li style="text-align: start; -webkit-text-stroke-width: 0px;">N8B: 08/14/2020</li>
+				<li style="text-align: start; -webkit-text-stroke-width: 0px;">N88: get all in system (All time)&nbsp;</li>
+			</ul>
+			</li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;">The change is impact on the term:
+			<ul>
+				<li style="text-align: start; -webkit-text-stroke-width: 0px;">Total Users</li>
+				<li style="text-align: start; -webkit-text-stroke-width: 0px;">CR</li>
+				<li style="text-align: start; -webkit-text-stroke-width: 0px;">RR</li>
+			</ul>
+			</li>
+		</ul>
+		</li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;">Add new row:&nbsp;<span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">No. of deposit users</span></span></span></span></span></span></li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Add new column &quot;MTD&quot; to get data from beginning date of yesterday&#39;s month to<s> current date</s> yesterday.</span></span></span></span></span></span></li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Change format from text to number on excel file</span></span></span></span></span></span></li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><span style="font-size:11pt"><span style="color:black"><span style="font-weight:400"><span style="font-style:normal"><span style="text-decoration:none"><span style="font-family:Calibri,sans-serif">Support new tab on excel file for multiple language, please refer <a href="https://nexdev.net/attachments/download/59985/MarketingReport_05042020_06022020_INH.xlsx">the attached file.</a></span></span></span></span></span></span></li>
+	</ul>
+	</li>
+</ul>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px">&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="color:#0000cd"><span style="font-size:12px"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:14px"><span style="font-family:arial"><strong>2. Bonus Claimed&nbsp;</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><font color="#0000cd" face="arial"><span style="font-size: 14px; background-color: rgb(255, 255, 255);"><b>2.1 View on Business Performance Highlights</b></span></font></p>
+
+<ul>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000" face="Calibri, sans-serif"><span style="font-size: 14.6667px;">Rename: &quot;Bonus Claimed&quot; to &quot;Bonus Amount Claimed&quot;</span></font></li>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000" face="Calibri, sans-serif"><span style="font-size: 14.6667px;">Fomular:&nbsp;</span></font>
+	<ul>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000" face="Calibri, sans-serif"><span style="font-size: 14.6667px;">Current: get number of users claimed bonus within date range</span></font></li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000" face="Calibri, sans-serif"><span style="font-size: 14.6667px;">Expected state: get total bonus amount claimed within date range</span></font></li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000" face="Calibri, sans-serif"><span style="font-size: 14.6667px;">Apply the change for both Report Date and Compare Date mode</span></font></li>
+	</ul>
+	</li>
+</ul>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="11909" src="../rich_files/000/011/909/original/Bonus%20Amount%20Claimed.png"></p>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;">&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><font color="#0000cd" face="arial"><span style="font-size: 14px; background-color: rgb(255, 255, 255);"><b>2.2 View Detais</b></span></font></p>
+
+<ul>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Rename: &quot;Bonus Claimed&quot; to &quot;Bonus Amount Claimed&quot;</span></font></font></li>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Rename:&nbsp;&quot;Total Bonus Claimed&quot; to &quot;Total Bonus Amount Claimed&quot;</span></font></font></li>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Fomular:</span></font></font>
+	<ul>
+		<li style="text-align:start; -webkit-text-stroke-width:0px"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Current: get number of users claimed bonus within date range</span></font></font></li>
+		<li style="text-align:start; -webkit-text-stroke-width:0px"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Expected state: get total bonus amount claimed within date range</span></font></font></li>
+		<li style="text-align:start; -webkit-text-stroke-width:0px"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Apply the change for both Report Date and Compare Date mode</span></font></font></li>
+	</ul>
+	</li>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000" face="Calibri, sans-serif"><span style="font-size: 14.6667px;">Add new column &quot;Description&quot; to describe more about bonus</span></font></li>
+</ul>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="11936" src="../rich_files/000/011/936/original/Bonus%20Amount%20Claimed%20Details.png"></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><font color="#0000cd" face="arial"><span style="font-size: 14px; background-color: rgb(255, 255, 255);"><b>3. NRU&nbsp;- View Details</b></span></font></p>
+
+<ul>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Add new column &quot;Description&quot; to describe more about bonus</span></font></font></li>
+</ul>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="12102" src="../rich_files/000/012/102/original/NRU%20Details.png"></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><font color="#0000cd" face="arial"><span style="font-size: 14px; background-color: rgb(255, 255, 255);"><b>4. Support Today data</b></span></font></p>
+
+<ul>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000" face="Calibri, sans-serif"><span style="font-size: 14.6667px;">Add new item &quot;Today&quot; in Report Date filter&nbsp;</span></font></li>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000" face="Calibri, sans-serif"><span style="font-size: 14.6667px;">For the modes Last x days, move From Date and To Date to support Today data</span></font></li>
+</ul>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><font color="#0000cd"><font face="arial"><span style="font-size:14px"><span style="background-color:#ffffff"><b>5. Changes on GUI</b></span></span></font></font></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><img alt="" data-rich-file-id="11915" src="../rich_files/000/011/915/original/GUI%20err1.png"></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><img alt="" data-rich-file-id="11914" src="../rich_files/000/011/914/original/GUI%20err2.png"></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px">&nbsp;</p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px"><span style="color:#0000cd"><span style="font-size:12px"><span style="font-family:&quot;Lucida Grande&quot;, verdana, arial, helvetica, sans-serif"><span style="font-style:normal"><span style="font-variant-ligatures:normal"><span style="font-variant-caps:normal"><span style="font-weight:400"><span style="letter-spacing:normal"><span style="orphans:2"><span style="text-transform:none"><span style="white-space:normal"><span style="widows:2"><span style="word-spacing:0px"><span style="background-color:#ffffff"><span style="text-decoration-style:initial"><span style="text-decoration-color:initial"><span style="font-size:14px"><span style="font-family:arial"><strong>6. Add new checkbox on filter section</strong></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></span></p>
+
+<ul>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Add new checkbox before Compare Date</span></font></font>
+
+	<ul>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Check: show data for compare date</span></font></font></li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Un-check (default): hide data for compare date</span></font></font></li>
+	</ul>
+	</li>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Impact:</span></font></font>
+	<ul>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Filter section: add new checkbox</span></font></font></li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Business Performance Highlights: show/hide Compare Date data in&nbsp;</span></font></font>
+		<ul>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">PU</span></font></font></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">AU</span></font></font></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">NRU</span></font></font></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Deposit Amount</span></font></font></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Withdrawal Amount</span></font></font></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Bonus Claimed</span></font></font></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">CR</span></font></font></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">RR</span></font></font></li>
+		</ul>
+		</li>
+		<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">View Details</span></font></font>
+		<ul>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">NRU details popup</span></font></font></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Bonus Amount Claimed details popup</span></font></font></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Withdrawal Amount details popup</span></font></font></li>
+			<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Export to excel of details popup</span></font></font></li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li style="text-align: start; -webkit-text-stroke-width: 0px;"><font color="#000000"><font face="Calibri, sans-serif"><span style="font-size:14.6667px">Mockup</span></font></font></li>
+</ul>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="12070" src="../rich_files/000/012/070/original/New%20filter.png"></p>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="12067" src="../rich_files/000/012/067/original/Business%20Performance%20Highlight.png"></p>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="12066" src="../rich_files/000/012/066/original/Bonus%20Claimed.png"></p>
+
+<p style="text-align:start; -webkit-text-stroke-width:0px">&nbsp;</p>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="12065" src="../rich_files/000/012/065/original/NRU.png"></p>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;"><img alt="" data-rich-file-id="12068" src="../rich_files/000/012/068/original/Withdrawal%20Amount.png"></p>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;">&nbsp;</p>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;">&nbsp;</p>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;">&nbsp;</p>
+
+<p style="text-align: start; -webkit-text-stroke-width: 0px; margin-left: 40px;">&nbsp;</p>
+</div>
+            <div class="attachments">
+                            <p>
+    <a class="icon icon-attachment" href="../files/2020/10/201022045734_MarketingReport_05042020_06022020_INH.xlsx">MarketingReport_05042020_06022020_INH.xlsx</a>
+    <span class="author">Jodie Bui, 2020-10-22</span>
+</p>
+
+                        </div>
+
+
+
+            <div id="wiki_add_attachment">
+              <p><a onclick="$(&#39;#add_attachment_form&#39;).show(); return false;" id="attach_files_link"
+                  href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products">New file</a>
+              </p>
+              <form id="add_attachment_form" style="display:none;" enctype="multipart/form-data"
+                action="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products/add_attachment"
+                accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="✓"><input type="hidden"
+                  name="authenticity_token"
+                  value="6VGqJ1DwTdNlPFfWjbVHp3cM8z2L3QlWaqr+CAtMGHlPI9swJCBiWra6pk19aSlTqL+fGuMHLTiFFubgsCN0ZQ==">
+                <div class="box">
+                  <p><span id="attachments_fields">
+                    </span>
+                    <span class="add_attachment">
+                      <input type="file" name="attachments[dummy][file]" class="file_selector" multiple="multiple"
+                        onchange="addInputFiles(this);" data-max-file-size="15728640"
+                        data-max-file-size-message="This file cannot be uploaded because it exceeds the maximum allowed file size (15 MB)"
+                        data-max-concurrent-uploads="2" data-upload-path="/uploads.js"
+                        data-description-placeholder="Optional description">
+                      (Maximum size: 15 MB)
+                    </span><span id="cbp_images_form">
+                      <span id="cbp_image_fields"></span>
+                      <span class="add_attachment"><a
+                          href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products#"
+                          onclick="cbImagePaste.showPasteDialog(); return false;; return false;"
+                          class="add_attachment">Add picture from clipboard</a>
+                        (Maximum size: 15 MB)</span>
+                    </span>
+
+                  </p>
+                </div>
+                <input type="submit" name="commit" value="Add">
+                <a onclick="$(&#39;#add_attachment_form&#39;).hide(); return false;"
+                  href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products">Cancel</a>
+              </form>
+            </div>
+
+            <p class="other-formats">Also available in: <span><a class="pdf" rel="nofollow"
+                  href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products.pdf">PDF</a></span>
+              <span><a class="html" rel="nofollow"
+                  href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products.html">HTML</a></span>
+              <span><a class="txt" rel="nofollow"
+                  href="https://nexdev.net/projects/nap-accounting-report/wiki/House_Win_Loss_by_Products.txt">TXT</a></span>
+            </p>
+
+
+            <div id="sidebarHandler">
+              <div id="hideSidebarButton" onclick="hideSideBar()"></div>
+            </div>
+
+            <div style="clear:both;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="ajax-indicator" style="display:none;"><span>Loading...</span></div>
+      <div id="ajax-modal" style="display:none;"></div>
+
+      <div id="footer">
+        <div class="bgl">
+          <div class="bgr">
+            Powered by <a href="https://www.redmine.org/">Redmine</a> © 2006-2017 Jean-Philippe Lang
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="display: none" id="custom_queries">
+    <h3>My custom queries</h3>
+    <ul class="queries">
+      <li><a class="query" href="https://nexdev.net/issues?query_id=193">My Features</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1364">Wabi Sabi Query</a></li>
+    </ul>
+    <h3>Custom queries</h3>
+    <ul class="queries">
+      <li><a class="query" href="https://nexdev.net/issues?query_id=742">All hotfixes_LastMonth</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=138">All Projects - Deployment Tickets</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=777">Alpha, NAP, ExtNAP: Closed Features &amp;
+          Hotfixes last week</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=774">Alpha, NAP, ExtNAP: Open Features &amp; Hotfix
+          - Other PMs</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1501">Alpha, NAP, ExtNAP: Release in the next 30
+          days</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=776">Alpha, NAP, ExtNAP: Release Plan in a month</a>
+      </li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1833">Audit: Orphaned Trackers</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1613">Ben Deploying Schedule</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1854">BU Assignment</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=809">Bug, Hotfix are Wont Fix or Fixed Later</a>
+      </li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=822">Business Request - Last 30 Days</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=824">Business Request: Open Features</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1614">Candy - Deploying Schedule</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1498">Candy's Reports</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=817">CSD Request - Last 30 days Report</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=803">CSD Request - Open Issues</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=858">Design Team - Open Tasks</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=44">Group By Projects</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=631">Hotfix - Updated Last Week</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=812">Hotfix for Alpha, NAP, ExtNAP</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=732">Incidents_LastMonth</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=863">Iris Team - Open Tasks</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1679">Julien - Upcoming Release</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1391">Monthly - Feature/Hotfix/Support - Data
+          Epic</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=902">NSD - Open Features</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=859">Olympus Team - Open Tasks</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=804">OPS Request - Open Issues</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1853">Orphaned Trackers</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1738">Pioneers - Task Management by Assignee</a>
+      </li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1739">Pioneers Task Management by Project</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1845">Pioneers – BU Assignment Review</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1021">PMO - Open Features without Release Date</a>
+      </li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=802">Request list - Group by Department (CSD, OPS,
+          Finance, etc.)</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1865">Sprint Meeting</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1360">Task Management</a></li>
+      <li><a class="query" href="https://nexdev.net/issues?query_id=1798">Weekly Report</a></li>
+    </ul>
+
+  </div>
+
+  <link rel="stylesheet" media="all" href="../assets/dropit.css">
+  <script src="../assets/dropit.js"></script>
+  <script src="../assets/jquery.cookie.js"></script>
+  <script src="../assets/top_menu.js"></script>
+  <script>
+    var relative_url_root = '';
+  </script>
+
+  <div style="display: none" id="spent_time_queries">
+
+
+    <a
+      href="https://nexdev.net/time_entries?utf8=%E2%9C%93&amp;f[]=spent_on&amp;op[spent_on]=%3Et-&amp;v[spent_on][]=14&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=project&amp;v[query]=last%202%20weeks%20spent%20time%20group%20by%20project">
+      Last 2 weeks spent time group by project
+    </a>
+    <a
+      href="https://nexdev.net/time_entries?utf8=%E2%9C%93&amp;f[]=spent_on&amp;op[spent_on]=w&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=user&amp;v[query]=Candy%20Spenttime">
+      Your spent time this week
+    </a>
+    <a
+      href="https://nexdev.net/time_entries?f[]=spent_on&amp;op[spent_on]=m&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=spent_on&amp;v[query]=Your%20spent%20time%20this%20month">
+      Your spent time this month
+    </a>
+    <a
+      href="https://nexdev.net/time_entries?f[]=spent_on&amp;op[spent_on]=lm&amp;f[]=user_id&amp;op[user_id]==&amp;v[user_id][]=me&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=spent_on&amp;v[query]=Your%20spent%20time%20last%20month">
+      Your spent time last month
+    </a>
+    <a
+      href="https://nexdev.net/time_entries/report?criteria[]=user&amp;f[]=spent_on&amp;op[spent_on]=lm&amp;f[]=user_id&amp;op[user_id]=*&amp;f[]=&amp;c[]=project&amp;c[]=spent_on&amp;c[]=user&amp;c[]=activity&amp;c[]=issue&amp;c[]=comments&amp;c[]=hours&amp;query[group_by]=&amp;columns=day&amp;criteria[]=&amp;v[query]=Spent%20Time%20of%20All">
+      Spent Time of All
+    </a>
+
+
+  </div>
+
+  <link rel="stylesheet" media="all" href="../assets/dropit(1).css">
+  <script src="../assets/dropit(1).js"></script>
+  <script src="../assets/save_spent_time_queries.js"></script>
+  <script>
+    //<![CDATA[
+    setSelect2Filter('issue_tags', { "url": "https://nexdev.net/auto_completes/redmine_tags" });
+    //]]>
+  </script>
+
+
+
+  <!-- input field span inspired by redmine/app/views/attachments/_form.html.erb -->
+
+
+  <!-- clipboard paste dialog -->
+  <div id="cbp_paste_dlg" title="Add picture from clipboard" style="display:none">
+    <script type="text/javascript">
+      // translated labels go here (inside namespace)
+      (function (cbImagePaste, $, undefined) {
+        cbImagePaste.cbp_txt_crop_box = "crop box:  x={1}  y={2}  width={3}  height={4}";
+        cbImagePaste.cbp_txt_print = "Use PrintScreen key and then Ctrl+V.";
+        cbImagePaste.cbp_txt_select = "Use mouse to select specific part of the image.";
+        cbImagePaste.cbp_txt_deselect = "Click outside selection to deselect.";
+        cbImagePaste.cbp_txt_empty_cb = "The clipboard is empty. Try PrintScreen key again.";
+        cbImagePaste.cbp_txt_no_image_cb = "No image found in the clipboard. Try PrintScreen key again.";
+        cbImagePaste.cbp_txt_no_image_pst = "No image has been pasted yet. Insert some first.";
+        cbImagePaste.cbp_txt_too_many_files = "Cannot add another attachment. Number of file attachments allowed for one update is limited to 10.";
+        cbImagePaste.cbp_txt_wrong_browser = "Your current browser cannot paste pictures. Please use Mozilla Firefox ver. >= 5, Google Chrome ver. >= 13 or Internet Explorer ver. >= 11.";
+        cbImagePaste.cbp_txt_btn_ok = "Ok";
+        cbImagePaste.cbp_txt_btn_cancel = "Cancel";
+        cbImagePaste.cbp_txt_too_big_image = "This file cannot be uploaded because it exceeds the maximum allowed file size (15 MB)";
+        cbImagePaste.cbp_max_attach_size = 15728640;
+        cbImagePaste.cbp_max_attachments = 10;
+        cbImagePaste.cbp_min_chrome_ver = 535;
+        cbImagePaste.cbp_min_firefox_ver = 5;
+        cbImagePaste.cbp_min_ie_ver = 11;
+        cbImagePaste.cbp_act_update_id = 244;
+      }(window.cbImagePaste = window.cbImagePaste || {}, j$cbp));
+    </script>
+
+    <div id="cbp_header_box">
+      <!-- canvas id="cbp_thumbnail" width="60" height="60"></canvas -->
+      <div id="cbp_instructions">&nbsp;</div>
+    </div>
+    <div id="cbp_panel_box">
+      <!-- place for pasted image editor -->
+    </div>
+  </div>
+
+  <!-- dialog to copy image link for wiki -->
+  <div id="cbp_link_dlg" title="Copy image and thumbnail link" style="display:none">
+    <input type="text" id="cbp_image_link" readonly="">
+    <p></p>
+    <input type="text" id="cbp_thumbnail_link" readonly="">
+  </div>
+
+  <script type="text/javascript">
+    if (field_formats === undefined) {
+      var field_formats = ['people']
+      var contact_filter_urls = { 'people': "/people/new/autocomplete_for_manager" };
+    } else {
+      field_formats.push('people');
+      contact_filter_urls['people'] = "/people/new/autocomplete_for_manager";
+    }
+  </script>
+
+
+
+
+</body>
+
+</html>
